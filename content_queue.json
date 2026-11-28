@@ -6770,7 +6770,7 @@
       "instagram"
     ],
     "timestamp_unix": 1795903200,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_tip",
     "title": "Tip: Add Reflective Gear",
@@ -6782,7 +6782,13 @@
       "photographer": "Ninari"
     },
     "duration": 12,
-    "caption": "Be seen. 🔦\n\nDo you walk after dark?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#funnydogvideos #workingdog #gsdheritage #canislupus #shepherdpower"
+    "caption": "Be seen. 🔦\n\nDo you walk after dark?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#funnydogvideos #workingdog #gsdheritage #canislupus #shepherdpower",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1697475822118508",
+    "published_at_utc": "2026-11-28T22:02:28.393270+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18119660747271577"
   },
   {
     "day": 38,
