@@ -6894,7 +6894,7 @@
       "instagram"
     ],
     "timestamp_unix": 1795969800,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_humor",
     "title": "My Shepherd Helping With Laundry",
@@ -6906,7 +6906,13 @@
       "photographer": "Oğuzhan Q"
     },
     "duration": 12,
-    "caption": "Folding is a team activity. 🧺\n\nWhere does yours nap?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#funnydogvideos #germanshepherd #gsd #gsdlife #germanshepherdfunny"
+    "caption": "Folding is a team activity. 🧺\n\nWhere does yours nap?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#funnydogvideos #germanshepherd #gsd #gsdlife #germanshepherdfunny",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1435550038658908",
+    "published_at_utc": "2026-11-29T16:31:59.640181+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18038636600666061"
   },
   {
     "day": 39,
