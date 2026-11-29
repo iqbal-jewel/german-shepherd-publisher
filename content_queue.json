@@ -6832,7 +6832,7 @@
       "instagram"
     ],
     "timestamp_unix": 1795919400,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: Tail Wags Have Meanings",
@@ -6844,7 +6844,13 @@
       "photographer": "Saleh  Bakhshiyev"
     },
     "duration": 12,
-    "caption": "A tail tells a story. 🐕\n\nWhat's yours saying?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#workingdog #gsdheritage #canislupus #shepherdpower #germanshepherd"
+    "caption": "A tail tells a story. 🐕\n\nWhat's yours saying?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#workingdog #gsdheritage #canislupus #shepherdpower #germanshepherd",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1683610356809622",
+    "published_at_utc": "2026-11-29T02:31:38.619055+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18389105254224453"
   },
   {
     "day": 39,
