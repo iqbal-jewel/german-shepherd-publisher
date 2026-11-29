@@ -6864,7 +6864,7 @@
       "instagram"
     ],
     "timestamp_unix": 1795960800,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "humor",
     "title": "The Drama Queen Limp",
@@ -6874,7 +6874,13 @@
       "kind": "photo",
       "id": 20859777,
       "photographer": "Maciej Cisowski"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122114294901530446",
+    "published_at_utc": "2026-11-29T14:00:21.837834+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18102257513399003"
   },
   {
     "day": 39,
