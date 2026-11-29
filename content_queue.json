@@ -6956,7 +6956,7 @@
       "instagram"
     ],
     "timestamp_unix": 1795989600,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: Dogs Dream",
@@ -6968,7 +6968,13 @@
       "photographer": "Aditya Bhagat"
     },
     "duration": 12,
-    "caption": "Dreaming of squirrels. 💭\n\nDoes yours twitch in sleep?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#workingdog #gsdheritage #canislupus #shepherdpower #germanshepherd"
+    "caption": "Dreaming of squirrels. 💭\n\nDoes yours twitch in sleep?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#workingdog #gsdheritage #canislupus #shepherdpower #germanshepherd",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "2173590746883183",
+    "published_at_utc": "2026-11-29T22:01:47.530437+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18199224034397852"
   },
   {
     "day": 39,
