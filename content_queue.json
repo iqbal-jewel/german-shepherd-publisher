@@ -6926,7 +6926,7 @@
       "instagram"
     ],
     "timestamp_unix": 1795977000,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "loyalty/pride",
     "title": "The Gentle Giant Moment",
@@ -6936,7 +6936,13 @@
       "kind": "photo",
       "id": 6734025,
       "photographer": "Igor Ferreira"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122114367909530446",
+    "published_at_utc": "2026-11-29T18:30:17.771142+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18613259455071978"
   },
   {
     "day": 39,
