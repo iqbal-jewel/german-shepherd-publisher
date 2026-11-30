@@ -6988,7 +6988,7 @@
       "instagram"
     ],
     "timestamp_unix": 1795998600,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "community",
     "title": "Sunday Pack Roll Call",
@@ -6998,7 +6998,13 @@
       "kind": "photo",
       "id": 6955730,
       "photographer": "Jorge Madrid"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122114455443530446",
+    "published_at_utc": "2026-11-30T00:31:06.575086+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18118324985147438"
   },
   {
     "day": 39,
