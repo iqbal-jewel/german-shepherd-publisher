@@ -7142,7 +7142,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796074200,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_tip",
     "title": "Tip: Give Senior Dogs Soft Bedding",
@@ -7154,7 +7154,13 @@
       "photographer": "Dmytro Glazunov"
     },
     "duration": 12,
-    "caption": "Comfort for seniors. 🤍\n\nHow old is your senior?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdheritage #canislupus #shepherdpower #germanshepherd #gsdguarddog"
+    "caption": "Comfort for seniors. 🤍\n\nHow old is your senior?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdheritage #canislupus #shepherdpower #germanshepherd #gsdguarddog",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1475898807851170",
+    "published_at_utc": "2026-11-30T21:31:53.255397+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18129253085289648"
   },
   {
     "day": 40,
