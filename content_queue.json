@@ -7018,7 +7018,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796005800,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_tip",
     "title": "Tip: Keep Holiday Treats Out Of Reach",
@@ -7030,7 +7030,13 @@
       "photographer": "Alexas Fotos"
     },
     "duration": 12,
-    "caption": "Keep the pack safe. 🎄\n\nShare with a dog owner.\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdheritage #canislupus #shepherdpower #germanshepherd #gsdguarddog"
+    "caption": "Keep the pack safe. 🎄\n\nShare with a dog owner.\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdheritage #canislupus #shepherdpower #germanshepherd #gsdguarddog",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "4851725355046731",
+    "published_at_utc": "2026-11-30T02:31:26.942384+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18501552844109272"
   },
   {
     "day": 40,
