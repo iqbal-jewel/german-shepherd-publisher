@@ -7112,7 +7112,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796061600,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "loyalty/pride",
     "title": "Sunrise Walk Bond",
@@ -7122,7 +7122,13 @@
       "kind": "photo",
       "id": 20621423,
       "photographer": "Yuliia Patrikhalkina"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122114655795530446",
+    "published_at_utc": "2026-11-30T18:00:46.653851+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17988955005132218"
   },
   {
     "day": 40,
