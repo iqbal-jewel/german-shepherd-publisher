@@ -7080,7 +7080,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796052600,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_humor",
     "title": "Dog On The Couch",
@@ -7092,7 +7092,13 @@
       "photographer": "Nataliya Vaitkevich"
     },
     "duration": 12,
-    "caption": "Rules are suggestions. 🛋️\n\nDoes yours own the sofa?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherd #gsd #gsdlife #germanshepherdfunny #gsdhumor"
+    "caption": "Rules are suggestions. 🛋️\n\nDoes yours own the sofa?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherd #gsd #gsdlife #germanshepherdfunny #gsdhumor",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "29214334784896658",
+    "published_at_utc": "2026-11-30T15:32:18.180366+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18127932554067854"
   },
   {
     "day": 40,
