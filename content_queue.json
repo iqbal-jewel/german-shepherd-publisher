@@ -7050,7 +7050,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796041800,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "humor",
     "title": "Mailman Conspiracy",
@@ -7060,7 +7060,13 @@
       "kind": "photo",
       "id": 31566539,
       "photographer": "Nadin Romanova"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122114599017530446",
+    "published_at_utc": "2026-11-30T12:31:10.353491+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18137641672827499"
   },
   {
     "day": 40,
