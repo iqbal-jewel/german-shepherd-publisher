@@ -7266,7 +7266,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796139000,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_humor",
     "title": "The Slow-Motion Betrayal",
@@ -7278,7 +7278,13 @@
       "photographer": "Anastasiya Badun"
     },
     "duration": 12,
-    "caption": "Freedom first. 🏃\n\nDoes yours have selective recall?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsd #gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove"
+    "caption": "Freedom first. 🏃\n\nDoes yours have selective recall?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsd #gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1196335060000635",
+    "published_at_utc": "2026-12-01T15:31:47.428045+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18147948763590920"
   },
   {
     "day": 41,
