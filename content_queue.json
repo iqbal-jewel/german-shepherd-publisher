@@ -7328,7 +7328,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796160600,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: They'Re Built For A Steady Trot",
@@ -7340,7 +7340,13 @@
       "photographer": "Irina Kulinich"
     },
     "duration": 12,
-    "caption": "Athletes in fur. 🏃\n\nHow far does yours walk?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#canislupus #shepherdpower #germanshepherd #gsdguarddog #gsdtraining"
+    "caption": "Athletes in fur. 🏃\n\nHow far does yours walk?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#canislupus #shepherdpower #germanshepherd #gsdguarddog #gsdtraining",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "29883923144627478",
+    "published_at_utc": "2026-12-01T21:32:10.394662+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18120839650820161"
   },
   {
     "day": 41,
