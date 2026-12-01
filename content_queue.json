@@ -7174,7 +7174,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796085000,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "wisdom",
     "title": "Coat Blow Season Routine",
@@ -7184,7 +7184,13 @@
       "kind": "photo",
       "id": 7664077,
       "photographer": "Morten H. Hansen"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122114748507530446",
+    "published_at_utc": "2026-12-01T00:31:17.668798+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18118975853015534"
   },
   {
     "day": 40,
