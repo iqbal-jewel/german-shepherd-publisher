@@ -7514,7 +7514,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796247000,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_tip",
     "title": "Tip: Take Photos At Eye Level",
@@ -7526,7 +7526,13 @@
       "photographer": "Regan Dsouza"
     },
     "duration": 12,
-    "caption": "Photo tip for the pack. 📸\n\nShare your best shot!\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#shepherdpower #germanshepherd #gsdguarddog #gsdtraining #schutzhund"
+    "caption": "Photo tip for the pack. 📸\n\nShare your best shot!\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#shepherdpower #germanshepherd #gsdguarddog #gsdtraining #schutzhund",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "3018937205119512",
+    "published_at_utc": "2026-12-02T21:33:46.265355+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17956301859300467"
   },
   {
     "day": 42,
