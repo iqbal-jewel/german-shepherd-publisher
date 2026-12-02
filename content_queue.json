@@ -7484,7 +7484,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796234400,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "loyalty/pride",
     "title": "Shepherd And Newborn",
@@ -7494,7 +7494,13 @@
       "kind": "photo",
       "id": 36607071,
       "photographer": "Mike Art 🎥 Visual Creator | Photography and Video 📸"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122115230139530446",
+    "published_at_utc": "2026-12-02T18:00:20.631931+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17949432684370051"
   },
   {
     "day": 42,
