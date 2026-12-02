@@ -7360,7 +7360,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796171400,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "community",
     "title": "Puppy Photo vs Today Glow-Up",
@@ -7370,7 +7370,13 @@
       "kind": "photo",
       "id": 30303884,
       "photographer": "JacLou- DL"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122115046881530446",
+    "published_at_utc": "2026-12-02T00:30:56.929652+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18138902318501268"
   },
   {
     "day": 41,
