@@ -7390,7 +7390,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796178600,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_tip",
     "title": "Tip: Make Recall A Party",
@@ -7402,7 +7402,13 @@
       "photographer": "Saleh  Bakhshiyev"
     },
     "duration": 12,
-    "caption": "Come when called. 🎉\n\nWhat's their best reward?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#shepherdpower #germanshepherd #gsdguarddog #gsdtraining #schutzhund"
+    "caption": "Come when called. 🎉\n\nWhat's their best reward?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#shepherdpower #germanshepherd #gsdguarddog #gsdtraining #schutzhund",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1456290626573879",
+    "published_at_utc": "2026-12-02T02:32:45.036389+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18193491877406703"
   },
   {
     "day": 42,
