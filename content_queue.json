@@ -7422,7 +7422,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796214600,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "humor",
     "title": "Zoom Meeting Cameo",
@@ -7432,7 +7432,13 @@
       "kind": "photo",
       "id": 35566036,
       "photographer": "Oğuzhan Q"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122115177723530446",
+    "published_at_utc": "2026-12-02T12:30:43.594603+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17942154618123022"
   },
   {
     "day": 42,
