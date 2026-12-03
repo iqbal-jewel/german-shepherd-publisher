@@ -7576,7 +7576,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796265000,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_humor",
     "title": "Dramatic Head Tilt",
@@ -7588,7 +7588,13 @@
       "photographer": "FOX ^.ᆽ.^= ∫"
     },
     "duration": 12,
-    "caption": "Works every time. 🤔\n\nWhat word triggers yours?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdhumor #germanshepherdlove #velcrodog #gsdcommunity #shepherdlife"
+    "caption": "Works every time. 🤔\n\nWhat word triggers yours?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdhumor #germanshepherdlove #velcrodog #gsdcommunity #shepherdlife",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1950553756104509",
+    "published_at_utc": "2026-12-03T02:31:56.645512+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18024250784949537"
   },
   {
     "day": 43,
