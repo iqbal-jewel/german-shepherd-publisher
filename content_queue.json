@@ -7638,7 +7638,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796311800,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: The 'Velcro Dog' Is Real",
@@ -7650,7 +7650,13 @@
       "photographer": "Luis Quintero"
     },
     "duration": 12,
-    "caption": "Bred to be close. 🧲\n\nDoes yours follow you?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#shepherdpower #germanshepherd #gsdguarddog #gsdtraining #schutzhund"
+    "caption": "Bred to be close. 🧲\n\nDoes yours follow you?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#shepherdpower #germanshepherd #gsdguarddog #gsdtraining #schutzhund",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1688336038823501",
+    "published_at_utc": "2026-12-03T15:32:25.937782+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17898913188682824"
   },
   {
     "day": 43,
