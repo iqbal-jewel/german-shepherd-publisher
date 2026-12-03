@@ -7670,7 +7670,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796320800,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "loyalty/pride",
     "title": "The Dog Who Waits At The Window",
@@ -7680,7 +7680,13 @@
       "kind": "photo",
       "id": 19750736,
       "photographer": "Meghav Gandhi"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122115484695530446",
+    "published_at_utc": "2026-12-03T18:00:45.628054+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18365842843219479"
   },
   {
     "day": 43,
