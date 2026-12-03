@@ -7700,7 +7700,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796333400,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_tip",
     "title": "Tip: Schedule Regular Vet Visits",
@@ -7712,7 +7712,13 @@
       "photographer": "Mark Youso"
     },
     "duration": 12,
-    "caption": "Prevention is care. 🩺\n\nWhen's the next visit?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherd #gsdguarddog #gsdtraining #schutzhund #k9unit"
+    "caption": "Prevention is care. 🩺\n\nWhen's the next visit?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherd #gsdguarddog #gsdtraining #schutzhund #k9unit",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "2437407223663031",
+    "published_at_utc": "2026-12-03T21:31:38.505089+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17920744782480350"
   },
   {
     "day": 43,
