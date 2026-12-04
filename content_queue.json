@@ -7732,7 +7732,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796344200,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "community",
     "title": "Working Line, Show Line Or Rescue Mix?",
@@ -7742,7 +7742,13 @@
       "kind": "photo",
       "id": 9640990,
       "photographer": "Ruben Ascensao"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122115551217530446",
+    "published_at_utc": "2026-12-04T00:30:55.206282+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18238365907322075"
   },
   {
     "day": 43,
