@@ -7855,7 +7855,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796407200,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "loyalty/pride",
     "title": "Rainy Day Loyalty",
@@ -7865,7 +7865,13 @@
       "kind": "photo",
       "id": 8811378,
       "photographer": "Jonathan Cooper"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122115736017530446",
+    "published_at_utc": "2026-12-04T18:01:11.675803+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18133540771864490"
   },
   {
     "day": 44,
