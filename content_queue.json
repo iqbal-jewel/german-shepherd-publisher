@@ -7885,7 +7885,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796419800,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_humor",
     "title": "My Shepherd And The Squirrel",
@@ -7897,7 +7897,13 @@
       "photographer": "T. Royce Xan"
     },
     "duration": 12,
-    "caption": "Squirrel surveillance is a full-time job. 🐿️\n\nWhat's your dog's obsession?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdlove #velcrodog #gsdcommunity #shepherdlife #dogmemes"
+    "caption": "Squirrel surveillance is a full-time job. 🐿️\n\nWhat's your dog's obsession?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdlove #velcrodog #gsdcommunity #shepherdlife #dogmemes",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "3712202028929739",
+    "published_at_utc": "2026-12-04T21:32:17.519634+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18105100775074639"
   },
   {
     "day": 44,
