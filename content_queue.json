@@ -7793,7 +7793,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796387400,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "humor",
     "title": "Wait Means Nothing Until Treats",
@@ -7803,7 +7803,13 @@
       "kind": "photo",
       "id": 17901792,
       "photographer": "Ollie Craig"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122115675423530446",
+    "published_at_utc": "2026-12-04T12:30:41.058233+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17958733515036739"
   },
   {
     "day": 44,
