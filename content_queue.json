@@ -7917,7 +7917,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796430600,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "community",
     "title": "Friday Photo Thread",
@@ -7927,7 +7927,13 @@
       "kind": "photo",
       "id": 31465279,
       "photographer": "Léo Gilmant"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122115784593530446",
+    "published_at_utc": "2026-12-05T00:30:51.339925+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18123788135070834"
   },
   {
     "day": 44,
