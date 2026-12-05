@@ -7947,7 +7947,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796437800,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: Every Dog Is Different",
@@ -7959,6 +7959,12 @@
       "photographer": "Chris knowles"
     },
     "duration": 12,
-    "caption": "No two shepherds are the same. 🖤\n\nWhat makes yours unique?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdtraining #schutzhund #k9unit #germanshepherdclub #gsdnation"
+    "caption": "No two shepherds are the same. 🖤\n\nWhat makes yours unique?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdtraining #schutzhund #k9unit #germanshepherdclub #gsdnation",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "28992881890393787",
+    "published_at_utc": "2026-12-05T02:32:24.906169+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18362668675168761"
   }
 ]
