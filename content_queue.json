@@ -7966,5 +7966,4505 @@
     "published_at_utc": "2026-12-05T02:32:24.906169+00:00",
     "instagram_published": true,
     "ig_live_id": "18362668675168761"
+  },
+  {
+    "day": 48,
+    "date_str": "2026-12-08",
+    "slot": "morning",
+    "time_est": "7:30 AM ET",
+    "utc_hour": 12,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1796733000,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "The Winter Coat Blowout",
+    "image_path": "content_assets/b2_001_1208_morning.jpg",
+    "caption": "Dec 8: The winter undercoat has entered the chat. Every black sweater you own now comes in 'shepherd sable'. 🌪️\n\nHow many lint rollers do you keep in your car?\n\n#germanshepherd #gsd #gsdlife #germanshepherdfunny #gsdhumor",
+    "pexels": {
+      "kind": "photo",
+      "id": 7223445,
+      "photographer": "Annette Aigner"
+    }
+  },
+  {
+    "day": 48,
+    "date_str": "2026-12-08",
+    "slot": "reel1",
+    "time_est": "10:30 AM ET",
+    "utc_hour": 15,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1796743800,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "Pov: You Opened A String Cheese",
+    "hook": "POV: YOU OPENED A STRING CHEESE",
+    "payoff": "Your shepherd was asleep upstairs. Now he's sitting at your knee.",
+    "source": {
+      "kind": "video",
+      "id": 33229156,
+      "photographer": "Alexander Mass"
+    },
+    "duration": 12,
+    "caption": "String cheese has a 5-mile acoustic radius. 🧀😂\n\nWhat snack summons your dog fastest?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub #germanshepherdmom"
+  },
+  {
+    "day": 48,
+    "date_str": "2026-12-08",
+    "slot": "afternoon",
+    "time_est": "1:00 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1796752800,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "Quiet Watcher By The Tree",
+    "image_path": "content_assets/b2_002_1208_afternoon.jpg",
+    "caption": "Every evening, right by the living room window or the tree—keeping quiet watch over the people they love. 🎄🖤\n\nDoes your shepherd have a favorite evening guard spot?\n\n#germanshepherd #gsd #unconditionallove #rainbowbridge #germanshepherdforever",
+    "pexels": {
+      "kind": "photo",
+      "id": 2898222,
+      "photographer": "K"
+    }
+  },
+  {
+    "day": 48,
+    "date_str": "2026-12-08",
+    "slot": "reel2",
+    "time_est": "4:30 PM ET",
+    "utc_hour": 21,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1796765400,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Use An Undercoat Rake Weekly",
+    "hook": "TIP: USE AN UNDERCOAT RAKE WEEKLY",
+    "payoff": "Brush gently with the grain to lift loose winter undercoat before it turns into tumbleweeds.",
+    "source": {
+      "kind": "photo",
+      "id": 6607388,
+      "photographer": "KATRIN  BOLOVTSOVA"
+    },
+    "duration": 12,
+    "caption": "Save your vacuum! 🧹\n\nWhich brush works best for you?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdclub #gsdnation #gsd #gsdlife #germanshepherdfunny"
+  },
+  {
+    "day": 48,
+    "date_str": "2026-12-08",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1796776200,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "December Photo Check-In",
+    "image_path": "content_assets/b2_003_1208_evening.jpg",
+    "caption": "December pack check-in! 📸 Drop a recent winter photo of your German Shepherd below—snowy, cozy, or mid-zoomie.\n\nWe love seeing the pack!\n\n#gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog",
+    "pexels": {
+      "kind": "photo",
+      "id": 7343455,
+      "photographer": "Jenda Kubeš"
+    }
+  },
+  {
+    "day": 48,
+    "date_str": "2026-12-08",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1796783400,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: Their Ears Rotate Independently",
+    "hook": "FACT: THEIR EARS ROTATE INDEPENDENTLY",
+    "payoff": "A shepherd's radar ears swivel independently like dishes to pinpoint exact sound direction.",
+    "source": {
+      "kind": "photo",
+      "id": 12167217,
+      "photographer": "Ardit Mbrati"
+    },
+    "duration": 12,
+    "caption": "Built-in directional sonar. 📡\n\nEver watched their ears track a sound?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdnation #gsd #gsdlife #germanshepherdfunny #gsdhumor"
+  },
+  {
+    "day": 49,
+    "date_str": "2026-12-09",
+    "slot": "morning",
+    "time_est": "7:30 AM ET",
+    "utc_hour": 12,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1796819400,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "Sock Thief On Parole",
+    "image_path": "content_assets/b2_004_1209_morning.jpg",
+    "caption": "You left one warm sock unattended for four seconds. It now belongs to the German Shepherd Union. 🧦😂\n\nWhat's the #1 household item your shepherd steals?\n\n#gsd #gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove",
+    "pexels": {
+      "kind": "photo",
+      "id": 10363544,
+      "photographer": "Ron Lach"
+    }
+  },
+  {
+    "day": 49,
+    "date_str": "2026-12-09",
+    "slot": "reel1",
+    "time_est": "10:30 AM ET",
+    "utc_hour": 15,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1796830200,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Practice 'Place' Before Guests Arrive",
+    "hook": "TIP: PRACTICE 'PLACE' BEFORE GUESTS ARRIVE",
+    "payoff": "Teach your shepherd to settle on a mat when the doorbell rings for calmer holiday hosting.",
+    "source": {
+      "kind": "photo",
+      "id": 20600677,
+      "photographer": "Nothing Ahead"
+    },
+    "duration": 12,
+    "caption": "Calm greetings start with 'Place'. 🚪\n\nDoes yours have a place bed?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdclub #gsdnation #gsd #gsdlife #germanshepherdfunny"
+  },
+  {
+    "day": 49,
+    "date_str": "2026-12-09",
+    "slot": "afternoon",
+    "time_est": "1:00 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1796839200,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "Eyes That Never Lie",
+    "image_path": "content_assets/b2_005_1209_afternoon.jpg",
+    "caption": "A German Shepherd looks at you like you are their entire world—because to them, you are. 🥹🐾\n\nTag someone who knows that exact look.\n\n#gsd #unconditionallove #rainbowbridge #germanshepherdforever #gsdlovers",
+    "pexels": {
+      "kind": "photo",
+      "id": 10687303,
+      "photographer": "Rohan Batra"
+    }
+  },
+  {
+    "day": 49,
+    "date_str": "2026-12-09",
+    "slot": "reel2",
+    "time_est": "4:30 PM ET",
+    "utc_hour": 21,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1796851800,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: They Have Web-Like Feet",
+    "hook": "FACT: THEY HAVE WEB-LIKE FEET",
+    "payoff": "Slightly webbed toes help German Shepherds swim and grip muddy or snowy terrain.",
+    "source": {
+      "kind": "photo",
+      "id": 15279810,
+      "photographer": "Julissa Pires"
+    },
+    "duration": 12,
+    "caption": "All-terrain athletes. 🐾\n\nDoes yours love swimming?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdnation #gsd #gsdlife #germanshepherdfunny #gsdhumor"
+  },
+  {
+    "day": 49,
+    "date_str": "2026-12-09",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1796862600,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "Winter Paw Balm Check",
+    "image_path": "content_assets/b2_006_1209_evening.jpg",
+    "caption": "Cold pavement and dry indoor heat can crack paw pads fast. 🐾\n\n✅ Wipe paws after every walk\n✅ Check between toes for ice balls\n✅ Use a dog-safe balm before bed\n\nWhat's your winter paw routine?\n\n#germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog #gsdcommunity",
+    "pexels": {
+      "kind": "photo",
+      "id": 13759829,
+      "photographer": "Philip Justin Mamelic"
+    }
+  },
+  {
+    "day": 49,
+    "date_str": "2026-12-09",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1796869800,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "When You Spell Out 'W-A-L-K'",
+    "hook": "WHEN YOU SPELL OUT 'W-A-L-K'",
+    "payoff": "Plot twist: your German Shepherd learned how to spell last Tuesday.",
+    "source": {
+      "kind": "video",
+      "id": 10944868,
+      "photographer": "Vincuk Konan"
+    },
+    "duration": 12,
+    "caption": "They're way too smart for spelling tricks now. 👟🐾\n\nWhich words can't you say out loud?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#pointyearsclub #germanshepherdmom #gsdworld #funnydogvideos #germanshepherd"
+  },
+  {
+    "day": 50,
+    "date_str": "2026-12-10",
+    "slot": "morning",
+    "time_est": "7:30 AM ET",
+    "utc_hour": 12,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1796905800,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "The Leash Jingle Teleport",
+    "image_path": "content_assets/b2_007_1210_morning.jpg",
+    "caption": "You barely brushed the leash hook with your elbow. Your shepherd materialized beside you in 0.1 seconds. 🐕💨\n\nWhat triggers instant teleportation in your house?\n\n#gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog",
+    "pexels": {
+      "kind": "photo",
+      "id": 7348542,
+      "photographer": "RDNE Stock project"
+    }
+  },
+  {
+    "day": 50,
+    "date_str": "2026-12-10",
+    "slot": "reel1",
+    "time_est": "10:30 AM ET",
+    "utc_hour": 15,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1796916600,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Tire The Brain, Not Just The Legs",
+    "hook": "TIP: TIRE THE BRAIN, NOT JUST THE LEGS",
+    "payoff": "15 minutes of scent games or puzzle feeders equals an hour of physical fetch.",
+    "source": {
+      "kind": "photo",
+      "id": 11453930,
+      "photographer": "Inge Van den Heuvel"
+    },
+    "duration": 12,
+    "caption": "Work that shepherd brain! 🧠\n\nWhat's your favorite puzzle toy?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdnation #gsd #gsdlife #germanshepherdfunny #gsdhumor"
+  },
+  {
+    "day": 50,
+    "date_str": "2026-12-10",
+    "slot": "afternoon",
+    "time_est": "1:00 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1796925600,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "Built For Loyalty",
+    "image_path": "content_assets/b2_008_1210_afternoon.jpg",
+    "caption": "Through every hard week, every late night, and every quiet morning—one shadow never leaves your side. 🛡️🖤\n\nGive a ❤️ if your shepherd carried you through this year.\n\n#shepherdpower #germanshepherd #gsdguarddog #gsdtraining #schutzhund",
+    "pexels": {
+      "kind": "photo",
+      "id": 18248872,
+      "photographer": "Marian Florinel Condruz"
+    }
+  },
+  {
+    "day": 50,
+    "date_str": "2026-12-10",
+    "slot": "reel2",
+    "time_est": "4:30 PM ET",
+    "utc_hour": 21,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1796938200,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: Over 18 Muscles Move Their Ears",
+    "hook": "FACT: OVER 18 MUSCLES MOVE THEIR EARS",
+    "payoff": "More than a dozen muscles control each ear, giving them dramatic expressions.",
+    "source": {
+      "kind": "photo",
+      "id": 18664591,
+      "photographer": "Marian Havenga"
+    },
+    "duration": 12,
+    "caption": "No wonder the head tilt is iconic. 👂\n\nWhat's your dog's cutest ear pose?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsd #gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove"
+  },
+  {
+    "day": 50,
+    "date_str": "2026-12-10",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1796949000,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "If Your Shepherd Had A Job Title",
+    "image_path": "content_assets/b2_009_1210_evening.jpg",
+    "caption": "If your German Shepherd had a real LinkedIn job title, what would it be? 💼🐾\n\nOurs: 'VP of Perimeter Security & Cheese Tax Collection.' Yours? 👇\n\n#germanshepherd #gsdguarddog #gsdtraining #schutzhund #k9unit",
+    "pexels": {
+      "kind": "photo",
+      "id": 18216266,
+      "photographer": "Piotr Wojnowski"
+    }
+  },
+  {
+    "day": 50,
+    "date_str": "2026-12-10",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1796956200,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "Buying A $90 Orthopedic Dog Bed",
+    "hook": "BUYING A $90 ORTHOPEDIC DOG BED",
+    "payoff": "Your shepherd: sleeps with his head on the bare tile floor.",
+    "source": {
+      "kind": "video",
+      "id": 31817210,
+      "photographer": "Rufaro Makaya"
+    },
+    "duration": 12,
+    "caption": "Every single time. 🛏️😂\n\nWhere does yours actually sleep?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdmom #gsdworld #funnydogvideos #germanshepherd #gsd"
+  },
+  {
+    "day": 51,
+    "date_str": "2026-12-11",
+    "slot": "morning",
+    "time_est": "7:30 AM ET",
+    "utc_hour": 12,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1796992200,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "Snow Nose Engaged",
+    "image_path": "content_assets/b2_010_1211_morning.jpg",
+    "caption": "First sniff of cold air: instant snow-plow mode. Face buried, tail wagging, zero regrets. ❄️😂\n\nDoes your shepherd love cold weather or refuse to step outside?\n\n#germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog #gsdcommunity",
+    "pexels": {
+      "kind": "photo",
+      "id": 6209967,
+      "photographer": "Yan Krukau"
+    }
+  },
+  {
+    "day": 51,
+    "date_str": "2026-12-11",
+    "slot": "reel1",
+    "time_est": "10:30 AM ET",
+    "utc_hour": 15,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797003000,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "The 6:00 Am Face-To-Face Check",
+    "hook": "THE 6:00 AM FACE-TO-FACE CHECK",
+    "payoff": "You open one eye. There is a shepherd nose two inches from yours.",
+    "source": {
+      "kind": "video",
+      "id": 10945659,
+      "photographer": "Vincuk Konan"
+    },
+    "duration": 12,
+    "caption": "Just making sure you're still alive and ready to feed him. 👀🐾\n\nHow does yours wake you?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#pointyearsclub #germanshepherdmom #gsdworld #funnydogvideos #germanshepherd"
+  },
+  {
+    "day": 51,
+    "date_str": "2026-12-11",
+    "slot": "afternoon",
+    "time_est": "1:00 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797012000,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "Puppy Ears To Noble Guardian",
+    "image_path": "content_assets/b2_011_1211_afternoon.jpg",
+    "caption": "One day they're tripping over their own oversized paws. Blink once, and they're guarding the whole house. 🥹\n\nHow old is your shepherd today?\n\n#germanshepherd #gsdguarddog #gsdtraining #schutzhund #k9unit",
+    "pexels": {
+      "kind": "photo",
+      "id": 10786371,
+      "photographer": "Velroy Fernandes"
+    }
+  },
+  {
+    "day": 51,
+    "date_str": "2026-12-11",
+    "slot": "reel2",
+    "time_est": "4:30 PM ET",
+    "utc_hour": 21,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797024600,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Keep Training Sessions Under 10 Minutes",
+    "hook": "TIP: KEEP TRAINING SESSIONS UNDER 10 MINUTES",
+    "payoff": "End while your shepherd still wants more—enthusiasm skyrockets next time.",
+    "source": {
+      "kind": "photo",
+      "id": 20368542,
+      "photographer": "Julissa Pires"
+    },
+    "duration": 12,
+    "caption": "Leave them wanting more! ⏱️\n\nWhat are you training this week?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog"
+  },
+  {
+    "day": 51,
+    "date_str": "2026-12-11",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797035400,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "Friday Shepherd Thread",
+    "image_path": "content_assets/b2_012_1211_evening.jpg",
+    "caption": "Happy Friday, pack! 📸 Drop your shepherd's best Friday face below—goofy, regal, or fast asleep.\n\nLet's fill the comments with good dogs!\n\n#gsdguarddog #gsdtraining #schutzhund #k9unit #germanshepherdclub",
+    "pexels": {
+      "kind": "photo",
+      "id": 8042247,
+      "photographer": "Messina Photo"
+    }
+  },
+  {
+    "day": 51,
+    "date_str": "2026-12-11",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797042600,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: They Were The First Guide Dogs",
+    "hook": "FACT: THEY WERE THE FIRST GUIDE DOGS",
+    "payoff": "In the 1920s, German Shepherds helped pioneer formal guide-dog training worldwide.",
+    "source": {
+      "kind": "photo",
+      "id": 18913819,
+      "photographer": "Genadi Yakovlev"
+    },
+    "duration": 12,
+    "caption": "Intelligence meets heart. 🦮\n\nDid you know this history?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog #gsdcommunity"
+  },
+  {
+    "day": 52,
+    "date_str": "2026-12-12",
+    "slot": "morning",
+    "time_est": "9:00 AM ET",
+    "utc_hour": 14,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797084000,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "The Bed Hog Protocol",
+    "image_path": "content_assets/b2_013_1212_morning.jpg",
+    "caption": "You bought a king-size bed for two humans. Somehow, one German Shepherd occupies 82% of the mattress. 🛏️🐾\n\nWhere does your shepherd sleep at night?\n\n#gsdhumor #germanshepherdlove #velcrodog #gsdcommunity #shepherdlife",
+    "pexels": {
+      "kind": "photo",
+      "id": 17800481,
+      "photographer": "Elina Volkova"
+    }
+  },
+  {
+    "day": 52,
+    "date_str": "2026-12-12",
+    "slot": "reel1",
+    "time_est": "11:30 AM ET",
+    "utc_hour": 16,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797093000,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "Trying To Fold Laundry Alone",
+    "hook": "TRYING TO FOLD LAUNDRY ALONE",
+    "payoff": "Warm towels? Those are officially a shepherd nest now.",
+    "source": {
+      "kind": "video",
+      "id": 38613811,
+      "photographer": "Yuliya Galagan"
+    },
+    "duration": 12,
+    "caption": "Laundry day is a team sport. 🧺😂\n\nDoes yours steal warm socks too?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdmom #gsdworld #funnydogvideos #germanshepherd #gsd"
+  },
+  {
+    "day": 52,
+    "date_str": "2026-12-12",
+    "slot": "afternoon",
+    "time_est": "1:30 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797100200,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "The Dog Who Waits At The Door",
+    "image_path": "content_assets/b2_014_1212_afternoon.jpg",
+    "caption": "No matter how long your day was, someone is waiting by the door like you've been gone for a year. 🖤\n\nTag the person your shepherd greets first!\n\n#germanshepherdforever #gsdlovers #germanshepherdoftheday #shepherdlove #gsdcommunity",
+    "pexels": {
+      "kind": "photo",
+      "id": 34618467,
+      "photographer": "Thái Trường Giang"
+    }
+  },
+  {
+    "day": 52,
+    "date_str": "2026-12-12",
+    "slot": "reel2",
+    "time_est": "5:00 PM ET",
+    "utc_hour": 22,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797112800,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: Sable Was The Original Coat",
+    "hook": "FACT: SABLE WAS THE ORIGINAL COAT",
+    "payoff": "Before black-and-tan dominated, agouti sable coats were common in early working lines.",
+    "source": {
+      "kind": "photo",
+      "id": 6235244,
+      "photographer": "Tima Miroshnichenko"
+    },
+    "duration": 12,
+    "caption": "Every coat color is stunning. 🖤\n\nWhat color is your shepherd?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog #gsdcommunity"
+  },
+  {
+    "day": 52,
+    "date_str": "2026-12-12",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797121800,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "Indoor Brain Games For Cold Days",
+    "image_path": "content_assets/b2_015_1212_evening.jpg",
+    "caption": "Too icy for a long hike? Tire out that shepherd brain indoors: 🧠\n\n1️⃣ Hide kibble in a rolled-up towel\n2️⃣ 10 minutes of 'find it' scent work\n3️⃣ Practice slow heel & stay drills\n\nWhich game does yours love most?\n\n#gsdtraining #schutzhund #k9unit #germanshepherdclub #gsdnation",
+    "pexels": {
+      "kind": "photo",
+      "id": 35393530,
+      "photographer": "Kaku Altynbekova"
+    }
+  },
+  {
+    "day": 52,
+    "date_str": "2026-12-12",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797129000,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Check Paw Pads After Salted Walks",
+    "hook": "TIP: CHECK PAW PADS AFTER SALTED WALKS",
+    "payoff": "Road salt and ice melt irritate paws—keep a warm damp towel right by the front door.",
+    "source": {
+      "kind": "photo",
+      "id": 10547434,
+      "photographer": "Artūras Kokorevas"
+    },
+    "duration": 12,
+    "caption": "Winter paw safety 101. 🐾\n\nDo you wipe paws after every walk?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdhumor #germanshepherdlove #velcrodog #gsdcommunity #shepherdlife"
+  },
+  {
+    "day": 53,
+    "date_str": "2026-12-13",
+    "slot": "morning",
+    "time_est": "9:00 AM ET",
+    "utc_hour": 14,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797170400,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "The Cheese Tax Collector",
+    "image_path": "content_assets/b2_016_1213_morning.jpg",
+    "caption": "No slice of cheddar enters this kitchen without a mandatory 15% audit by the head of security. 🧀😂\n\nWhat's your shepherd's favorite human-safe snack?\n\n#germanshepherdlove #velcrodog #gsdcommunity #shepherdlife #dogmemes",
+    "pexels": {
+      "kind": "photo",
+      "id": 31733476,
+      "photographer": "Ionela Mat"
+    }
+  },
+  {
+    "day": 53,
+    "date_str": "2026-12-13",
+    "slot": "reel1",
+    "time_est": "11:30 AM ET",
+    "utc_hour": 16,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797179400,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "When The Neighbor'S Leaf Blows By",
+    "hook": "WHEN THE NEIGHBOR'S LEAF BLOWS BY",
+    "payoff": "DEFCON 1 perimeter alert. Crisis averted. Treat required.",
+    "source": {
+      "kind": "photo",
+      "id": 5997086,
+      "photographer": "Alexander Nadrilyanski"
+    },
+    "duration": 12,
+    "caption": "Neighborhood watch never takes a day off. 🍂🚨\n\nWhat's your dog's funniest false alarm?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdworld #funnydogvideos #germanshepherd #gsd #gsdlife"
+  },
+  {
+    "day": 53,
+    "date_str": "2026-12-13",
+    "slot": "afternoon",
+    "time_est": "1:30 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797186600,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "Grey Muzzle, Golden Heart",
+    "image_path": "content_assets/b2_017_1213_afternoon.jpg",
+    "caption": "A frosted face just means years of faithful mornings, muddy hikes, and unbreakable trust. 🤍🐾\n\nDrop a 🤍 for every senior German Shepherd.\n\n#gsdlovers #germanshepherdoftheday #shepherdlove #gsdcommunity #gentlegiant",
+    "pexels": {
+      "kind": "photo",
+      "id": 12266589,
+      "photographer": "Utopix Pictures Pictures"
+    }
+  },
+  {
+    "day": 53,
+    "date_str": "2026-12-13",
+    "slot": "reel2",
+    "time_est": "5:00 PM ET",
+    "utc_hour": 22,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797199200,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: They Trot For Endurance",
+    "hook": "FACT: THEY TROT FOR ENDURANCE",
+    "payoff": "A German Shepherd's flying trot covers huge ground while saving energy.",
+    "source": {
+      "kind": "photo",
+      "id": 9949094,
+      "photographer": "Alexey Demidov"
+    },
+    "duration": 12,
+    "caption": "Effortless athletic stride. 🏃\n\nHow far do you walk together?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdhumor #germanshepherdlove #velcrodog #gsdcommunity #shepherdlife"
+  },
+  {
+    "day": 53,
+    "date_str": "2026-12-13",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797208200,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "Sunday Pack Roll Call",
+    "image_path": "content_assets/b2_018_1213_evening.jpg",
+    "caption": "Sunday pack roll call! 🐾 Tell us your shepherd's name, coat color, and their funniest habit.\n\nWe read every single reply!\n\n#gsdcommunity #shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub",
+    "pexels": {
+      "kind": "photo",
+      "id": 35717823,
+      "photographer": "Himanshu Tambe"
+    }
+  },
+  {
+    "day": 53,
+    "date_str": "2026-12-13",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797215400,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Rotate Toys Every Few Days",
+    "hook": "TIP: ROTATE TOYS EVERY FEW DAYS",
+    "payoff": "Put half the toys in a closet and swap weekly so old favorites feel brand new.",
+    "source": {
+      "kind": "photo",
+      "id": 27124732,
+      "photographer": "Click to focus"
+    },
+    "duration": 12,
+    "caption": "Free new-toy excitement! 🧸\n\nHow many toys are out right now?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdlove #velcrodog #gsdcommunity #shepherdlife #dogmemes"
+  },
+  {
+    "day": 54,
+    "date_str": "2026-12-14",
+    "slot": "morning",
+    "time_est": "7:30 AM ET",
+    "utc_hour": 12,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797251400,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "Monday Alarm Clock: Wet Nose",
+    "image_path": "content_assets/b2_019_1214_morning.jpg",
+    "caption": "Snooze button? Not available. At 6:00 AM sharp, a cold wet nose nudges your elbow until you're upright. ⏰🐾\n\nWhat time does your shepherd wake you up?\n\n#velcrodog #gsdcommunity #shepherdlife #dogmemes #germanshepherdoftheday",
+    "pexels": {
+      "kind": "photo",
+      "id": 18847896,
+      "photographer": "Nikki L'Italien"
+    }
+  },
+  {
+    "day": 54,
+    "date_str": "2026-12-14",
+    "slot": "reel1",
+    "time_est": "10:30 AM ET",
+    "utc_hour": 15,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797262200,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Reward Calmness Automatically",
+    "hook": "TIP: REWARD CALMNESS AUTOMATICALLY",
+    "payoff": "Drop a treat quietly whenever your shepherd chooses to lie down calmly on their own.",
+    "source": {
+      "kind": "photo",
+      "id": 18421961,
+      "photographer": "Jah Nomad"
+    },
+    "duration": 12,
+    "caption": "Capture calm behavior! ✨\n\nTry this tonight and watch the difference.\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdhumor #germanshepherdlove #velcrodog #gsdcommunity #shepherdlife"
+  },
+  {
+    "day": 54,
+    "date_str": "2026-12-14",
+    "slot": "afternoon",
+    "time_est": "1:00 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797271200,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "The Steady Presence",
+    "image_path": "content_assets/b2_020_1214_afternoon.jpg",
+    "caption": "You don't have to explain a bad day to a German Shepherd. They just lean their shoulder against your leg and stay. 🖤\n\nShare a moment your shepherd comforted you.\n\n#germanshepherdoftheday #shepherdlove #gsdcommunity #gentlegiant #guardiandog",
+    "pexels": {
+      "kind": "photo",
+      "id": 4148977,
+      "photographer": "Gustavo Fring"
+    }
+  },
+  {
+    "day": 54,
+    "date_str": "2026-12-14",
+    "slot": "reel2",
+    "time_est": "4:30 PM ET",
+    "utc_hour": 21,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797283800,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: Their Nose Has 225 Million Receptors",
+    "hook": "FACT: THEIR NOSE HAS 225 MILLION RECEPTORS",
+    "payoff": "Humans have around 5 million—which is why scent games tire shepherds out fast.",
+    "source": {
+      "kind": "photo",
+      "id": 33308763,
+      "photographer": "Genadi Yakovlev"
+    },
+    "duration": 12,
+    "caption": "Superpower noses. 👃\n\nHave you tried scent games?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdlove #velcrodog #gsdcommunity #shepherdlife #dogmemes"
+  },
+  {
+    "day": 54,
+    "date_str": "2026-12-14",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797294600,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "3 Holiday Hazards For Dogs",
+    "image_path": "content_assets/b2_021_1214_evening.jpg",
+    "caption": "Quick December safety reminder for shepherd homes: 🎄\n\n1️⃣ Keep chocolate, raisins & xylitol high up\n2️⃣ Watch out for tinsel & fragile glass ornaments\n3️⃣ Skip cooked poultry bones—stick to dog treats\n\nShare to keep the pack safe!\n\n#k9unit #germanshepherdclub #gsdnation #gsd #gsdlife",
+    "pexels": {
+      "kind": "photo",
+      "id": 33203936,
+      "photographer": "Haberdoedas Photography"
+    }
+  },
+  {
+    "day": 54,
+    "date_str": "2026-12-14",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797301800,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "Telling Your Shepherd 'No'",
+    "hook": "TELLING YOUR SHEPHERD 'NO'",
+    "payoff": "He heard 'ask again in 10 seconds with cuter eyes'.",
+    "source": {
+      "kind": "photo",
+      "id": 2898201,
+      "photographer": "K"
+    },
+    "duration": 12,
+    "caption": "Negotiation tactics: 10/10. 🥹🐾\n\nCan you resist those eyes?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsd #gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove"
+  },
+  {
+    "day": 55,
+    "date_str": "2026-12-15",
+    "slot": "morning",
+    "time_est": "7:30 AM ET",
+    "utc_hour": 12,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797337800,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "Couch Rule: Negotiable",
+    "image_path": "content_assets/b2_022_1215_morning.jpg",
+    "caption": "Day 1: 'No dogs on the sofa.' Day 14: You're sitting on the floor because he looked comfortable. 🛋️😂\n\nWho actually owns the couch in your home?\n\n#gsdcommunity #shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub",
+    "pexels": {
+      "kind": "photo",
+      "id": 16337768,
+      "photographer": "Irina Solianyk"
+    }
+  },
+  {
+    "day": 55,
+    "date_str": "2026-12-15",
+    "slot": "reel1",
+    "time_est": "10:30 AM ET",
+    "utc_hour": 15,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797348600,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: They Bond Deeply To One Family",
+    "hook": "FACT: THEY BOND DEEPLY TO ONE FAMILY",
+    "payoff": "Bred as close human partners, shepherds thrive on being part of daily household life.",
+    "source": {
+      "kind": "photo",
+      "id": 2409009,
+      "photographer": "Catherine  Sheila"
+    },
+    "duration": 12,
+    "caption": "Never a kennel dog—always family. 🏡\n\nWhere is yours right now?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdlove #velcrodog #gsdcommunity #shepherdlife #dogmemes"
+  },
+  {
+    "day": 55,
+    "date_str": "2026-12-15",
+    "slot": "afternoon",
+    "time_est": "1:00 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797357600,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "Courage And Kindness",
+    "image_path": "content_assets/b2_023_1215_afternoon.jpg",
+    "caption": "Fierce enough to stand between you and anything—gentle enough to take a treat with soft lips. 🛡️❤️\n\nThat's the German Shepherd balance.\n\n#k9unit #germanshepherdclub #gsdnation #souldog #gsd",
+    "pexels": {
+      "kind": "photo",
+      "id": 13438679,
+      "photographer": "Jorge Zaldívar Marroquín"
+    }
+  },
+  {
+    "day": 55,
+    "date_str": "2026-12-15",
+    "slot": "reel2",
+    "time_est": "4:30 PM ET",
+    "utc_hour": 21,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797370200,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "The Wet Dog Shake",
+    "hook": "THE WET DOG SHAKE",
+    "payoff": "Step 1: wait until you're standing right next to him. Step 2: tornado.",
+    "source": {
+      "kind": "photo",
+      "id": 969381,
+      "photographer": "Jozef Fehér"
+    },
+    "duration": 12,
+    "caption": "Timing is everything. 💦😂\n\nWho else gets soaked after every rainy walk?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsd #gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove"
+  },
+  {
+    "day": 55,
+    "date_str": "2026-12-15",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797381000,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "Rate Your Shepherd's Ears",
+    "image_path": "content_assets/b2_024_1215_evening.jpg",
+    "caption": "On a scale from 'floppy puppy satellite' to 'full airport radar tower,' where are your shepherd's ears right now? 📡👇\n\n#dogmemes #germanshepherdoftheday #pointyearsclub #germanshepherdmom #gsdworld",
+    "pexels": {
+      "kind": "photo",
+      "id": 8639600,
+      "photographer": "Kate Eliot"
+    }
+  },
+  {
+    "day": 55,
+    "date_str": "2026-12-15",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797388200,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Use High-Value Treats In New Places",
+    "hook": "TIP: USE HIGH-VALUE TREATS IN NEW PLACES",
+    "payoff": "Distractions are louder outside—upgrade from kibble to tiny pieces of boiled chicken or cheese.",
+    "source": {
+      "kind": "photo",
+      "id": 7819272,
+      "photographer": "Gustavo Villegas"
+    },
+    "duration": 12,
+    "caption": "Match the reward to the environment. 🧀\n\nWhat's your dog's #1 jackpot treat?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdcommunity #shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub"
+  },
+  {
+    "day": 56,
+    "date_str": "2026-12-16",
+    "slot": "morning",
+    "time_est": "7:30 AM ET",
+    "utc_hour": 12,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797424200,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "The Car Ride Co-Pilot",
+    "image_path": "content_assets/b2_025_1216_morning.jpg",
+    "caption": "Window cracked two inches. Ears pinned back. Chin resting right on your shoulder. Best co-pilot ever. 🚗🐾\n\nDoes yours ride like a statue or sing the whole way?\n\n#shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub #germanshepherdmom",
+    "pexels": {
+      "kind": "photo",
+      "id": 35259929,
+      "photographer": "Joost van Os"
+    }
+  },
+  {
+    "day": 56,
+    "date_str": "2026-12-16",
+    "slot": "reel1",
+    "time_est": "10:30 AM ET",
+    "utc_hour": 15,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797435000,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: Puppy Teeth Are Needle-Sharp",
+    "hook": "FACT: PUPPY TEETH ARE NEEDLE-SHARP",
+    "payoff": "From 3 to 6 months, baby teeth fall out as 42 adult teeth grow in.",
+    "source": {
+      "kind": "photo",
+      "id": 11780273,
+      "photographer": "Inge Van den Heuvel"
+    },
+    "duration": 12,
+    "caption": "Landshark era explained! 🦈\n\nHow did you survive teething?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#velcrodog #gsdcommunity #shepherdlife #dogmemes #germanshepherdoftheday"
+  },
+  {
+    "day": 56,
+    "date_str": "2026-12-16",
+    "slot": "afternoon",
+    "time_est": "1:00 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797444000,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "Born To Protect Their Pack",
+    "image_path": "content_assets/b2_026_1216_afternoon.jpg",
+    "caption": "Whether you live in a city apartment or a quiet farmhouse, a German Shepherd watches over their family with everything they have. 🖤\n\nDrop a 🛡️ for your protector!\n\n#germanshepherdclub #gsdnation #souldog #gsd #unconditionallove",
+    "pexels": {
+      "kind": "photo",
+      "id": 16494001,
+      "photographer": "Saleh  Bakhshiyev"
+    }
+  },
+  {
+    "day": 56,
+    "date_str": "2026-12-16",
+    "slot": "reel2",
+    "time_est": "4:30 PM ET",
+    "utc_hour": 21,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797456600,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "Playing Dead To Test Your Dog",
+    "hook": "PLAYING DEAD TO TEST YOUR DOG",
+    "payoff": "Other dogs: panic. German Shepherd: brings you a squeaky ball.",
+    "source": {
+      "kind": "photo",
+      "id": 33843638,
+      "photographer": "Camilo Ospina"
+    },
+    "duration": 12,
+    "caption": "Priorities are crystal clear. 🎾😂\n\nWhat would yours do?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog"
+  },
+  {
+    "day": 56,
+    "date_str": "2026-12-16",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797467400,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "What's Your Shepherd's Favorite Toy?",
+    "image_path": "content_assets/b2_027_1216_evening.jpg",
+    "caption": "Rope tug, tennis ball, plush squeaker, or a literal plastic water bottle? 🎾\n\nDrop their #1 obsession in the comments!\n\n#germanshepherdoftheday #pointyearsclub #germanshepherdmom #gsdworld #funnydogvideos",
+    "pexels": {
+      "kind": "photo",
+      "id": 18014557,
+      "photographer": "Heino Schliep"
+    }
+  },
+  {
+    "day": 56,
+    "date_str": "2026-12-16",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797474600,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Avoid Running Right After Meals",
+    "hook": "TIP: AVOID RUNNING RIGHT AFTER MEALS",
+    "payoff": "Give large deep-chested breeds 60–90 minutes of calm rest before and after eating.",
+    "source": {
+      "kind": "photo",
+      "id": 4331569,
+      "photographer": "Borta"
+    },
+    "duration": 12,
+    "caption": "Important bloat prevention habit. 🥣\n\nShare this reminder with a GSD owner!\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub #germanshepherdmom"
+  },
+  {
+    "day": 57,
+    "date_str": "2026-12-17",
+    "slot": "morning",
+    "time_est": "7:30 AM ET",
+    "utc_hour": 12,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797510600,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "Wrapper Crinkle Detected",
+    "image_path": "content_assets/b2_028_1217_morning.jpg",
+    "caption": "They slept right through thunder and a delivery truck. One quiet candy wrapper crinkle: full tactical standing. 📡😂\n\nWhat sound wakes your shepherd from a dead sleep?\n\n#dogmemes #germanshepherdoftheday #pointyearsclub #germanshepherdmom #gsdworld",
+    "pexels": {
+      "kind": "photo",
+      "id": 7268657,
+      "photographer": "Thirdman"
+    }
+  },
+  {
+    "day": 57,
+    "date_str": "2026-12-17",
+    "slot": "reel1",
+    "time_est": "10:30 AM ET",
+    "utc_hour": 15,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797521400,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Teach 'Drop It' With A Trade",
+    "hook": "TIP: TEACH 'DROP IT' WITH A TRADE",
+    "payoff": "Never chase—trade a toy for a better treat so giving things up feels like a win.",
+    "source": {
+      "kind": "photo",
+      "id": 7348527,
+      "photographer": "RDNE Stock project"
+    },
+    "duration": 12,
+    "caption": "Make 'drop it' a happy game. 🎾\n\nDoes yours trade cleanly?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdcommunity #shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub"
+  },
+  {
+    "day": 57,
+    "date_str": "2026-12-17",
+    "slot": "afternoon",
+    "time_est": "1:00 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797530400,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "Unconditional Devotion",
+    "image_path": "content_assets/b2_029_1217_afternoon.jpg",
+    "caption": "People come and go, seasons change, but a German Shepherd's loyalty never wavers for a single day. 🥹🐾\n\nHow long have you been a shepherd owner?\n\n#gentlegiant #guardiandog #germanshepherdfamily #foreverinmyheart #gsdtribute",
+    "pexels": {
+      "kind": "photo",
+      "id": 6907083,
+      "photographer": "Morten H. Hansen"
+    }
+  },
+  {
+    "day": 57,
+    "date_str": "2026-12-17",
+    "slot": "reel2",
+    "time_est": "4:30 PM ET",
+    "utc_hour": 21,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797543000,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: They Watch Human Eye Gaze",
+    "hook": "FACT: THEY WATCH HUMAN EYE GAZE",
+    "payoff": "Studies show working dogs read subtle eye movements and pointing gestures naturally.",
+    "source": {
+      "kind": "photo",
+      "id": 18454867,
+      "photographer": "Elina Volkova"
+    },
+    "duration": 12,
+    "caption": "They're always studying you. 👀\n\nDoes yours read your mind?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub #germanshepherdmom"
+  },
+  {
+    "day": 57,
+    "date_str": "2026-12-17",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797553800,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "Winter Hydration Reminder",
+    "image_path": "content_assets/b2_030_1217_evening.jpg",
+    "caption": "Dogs still need plenty of fresh water in cold weather—especially in heated homes! 💧\n\nDo you notice yours drinking more or less in winter?\n\n#pointyearsclub #germanshepherdmom #gsdworld #funnydogvideos #gsdears",
+    "pexels": {
+      "kind": "photo",
+      "id": 15007013,
+      "photographer": "Ric hard"
+    }
+  },
+  {
+    "day": 57,
+    "date_str": "2026-12-17",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797561000,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "When You Move Two Inches",
+    "hook": "WHEN YOU MOVE TWO INCHES",
+    "payoff": "Your shepherd: 'Are we leaving? Grabbing snacks? Going outside?'",
+    "source": {
+      "kind": "photo",
+      "id": 11747705,
+      "photographer": "Inge Van den Heuvel"
+    },
+    "duration": 12,
+    "caption": "Zero chill, 100% readiness. 🐾😂\n\nDoes yours shadow your every move?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdhumor #germanshepherdlove #velcrodog #gsdcommunity #shepherdlife"
+  },
+  {
+    "day": 58,
+    "date_str": "2026-12-18",
+    "slot": "morning",
+    "time_est": "7:30 AM ET",
+    "utc_hour": 12,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797597000,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "The Muddy Paw Artwork",
+    "image_path": "content_assets/b2_031_1218_morning.jpg",
+    "caption": "You mopped the kitchen floor ten minutes ago. Your shepherd just signed it in fresh backyard mud. 🐾😂\n\nDrop a 🧹 if you gave up on spotless floors.\n\n#germanshepherdoftheday #pointyearsclub #germanshepherdmom #gsdworld #funnydogvideos",
+    "pexels": {
+      "kind": "photo",
+      "id": 10380324,
+      "photographer": "Ray Bilcliff"
+    }
+  },
+  {
+    "day": 58,
+    "date_str": "2026-12-18",
+    "slot": "reel1",
+    "time_est": "10:30 AM ET",
+    "utc_hour": 15,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797607800,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: Double Coats Regulate Heat Too",
+    "hook": "FACT: DOUBLE COATS REGULATE HEAT TOO",
+    "payoff": "The undercoat insulates against winter cold AND helps block summer heat.",
+    "source": {
+      "kind": "photo",
+      "id": 931876,
+      "photographer": "Daniel Bendig"
+    },
+    "duration": 12,
+    "caption": "Never shave a double coat! ❄️\n\nHow often do you brush?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub #germanshepherdmom"
+  },
+  {
+    "day": 58,
+    "date_str": "2026-12-18",
+    "slot": "afternoon",
+    "time_est": "1:00 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797616800,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "Watching Over The Little Ones",
+    "image_path": "content_assets/b2_032_1218_afternoon.jpg",
+    "caption": "There is no gentler babysitter on earth than a German Shepherd who knows who belongs to their pack. 🥹❤️\n\nShare a photo or story of your shepherd with kids!\n\n#guardiandog #germanshepherdfamily #foreverinmyheart #gsdtribute #souldog",
+    "pexels": {
+      "kind": "photo",
+      "id": 4331567,
+      "photographer": "Borta"
+    }
+  },
+  {
+    "day": 58,
+    "date_str": "2026-12-18",
+    "slot": "reel2",
+    "time_est": "4:30 PM ET",
+    "utc_hour": 21,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797629400,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "The Winter Zoomies",
+    "hook": "THE WINTER ZOOMIES",
+    "payoff": "Cold air hits the nose. Suddenly you own a 90-pound reindeer.",
+    "source": {
+      "kind": "photo",
+      "id": 35836494,
+      "photographer": "Cara Denison"
+    },
+    "duration": 12,
+    "caption": "Snow or chilly mornings = instant zoomies. ❄️💨\n\nDoes cold weather charge up yours?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdhumor #germanshepherdlove #velcrodog #gsdcommunity #shepherdlife"
+  },
+  {
+    "day": 58,
+    "date_str": "2026-12-18",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797640200,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "Friday Photo Dump",
+    "image_path": "content_assets/b2_033_1218_evening.jpg",
+    "caption": "Friday photo dump! 📸 Post the most unhinged or most majestic photo of your German Shepherd from this week.\n\nNo wrong answers!\n\n#germanshepherdmom #gsdworld #funnydogvideos #gsdears #germanshepherdpuppy",
+    "pexels": {
+      "kind": "photo",
+      "id": 35566035,
+      "photographer": "Oğuzhan Q"
+    }
+  },
+  {
+    "day": 58,
+    "date_str": "2026-12-18",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797647400,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Add A Clip-On Led Light For Night Walks",
+    "hook": "TIP: ADD A CLIP-ON LED LIGHT FOR NIGHT WALKS",
+    "payoff": "Short winter days mean dark evening walks—light up both your collar and your jacket.",
+    "source": {
+      "kind": "photo",
+      "id": 33960658,
+      "photographer": "Danaila Danuta"
+    },
+    "duration": 12,
+    "caption": "Stay visible after sunset! 🌙\n\nWhat gear do you use at night?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdoftheday #pointyearsclub #germanshepherdmom #gsdworld #funnydogvideos"
+  },
+  {
+    "day": 59,
+    "date_str": "2026-12-19",
+    "slot": "morning",
+    "time_est": "9:00 AM ET",
+    "utc_hour": 14,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797688800,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "The Ball Hoarder",
+    "image_path": "content_assets/b2_034_1219_morning.jpg",
+    "caption": "There are three tennis balls under the couch, two in the yard, and one in your shoe—and he still needs a sixth. 🎾😂\n\nHow many balls does your shepherd own?\n\n#pointyearsclub #germanshepherdmom #gsdworld #funnydogvideos #germanshepherd",
+    "pexels": {
+      "kind": "photo",
+      "id": 16740063,
+      "photographer": "AINNNEK"
+    }
+  },
+  {
+    "day": 59,
+    "date_str": "2026-12-19",
+    "slot": "reel1",
+    "time_est": "11:30 AM ET",
+    "utc_hour": 16,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797697800,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Use A Long Line In Open Parks",
+    "hook": "TIP: USE A LONG LINE IN OPEN PARKS",
+    "payoff": "A 15-to-30ft training leash lets your shepherd explore safely while building reliable recall.",
+    "source": {
+      "kind": "photo",
+      "id": 15989977,
+      "photographer": "Saleh  Bakhshiyev"
+    },
+    "duration": 12,
+    "caption": "Freedom with safety. 🌿\n\nDo you use a long line?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#dogmemes #germanshepherdoftheday #pointyearsclub #germanshepherdmom #gsdworld"
+  },
+  {
+    "day": 59,
+    "date_str": "2026-12-19",
+    "slot": "afternoon",
+    "time_est": "1:30 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797705000,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "Working Spirit, Family Heart",
+    "image_path": "content_assets/b2_035_1219_afternoon.jpg",
+    "caption": "Smart, driven, alert—and completely melted the second you scratch right behind their ears. 🖤🐾\n\nWhere is your shepherd's favorite scratch spot?\n\n#germanshepherdfamily #foreverinmyheart #gsdtribute #souldog #germanshepherd",
+    "pexels": {
+      "kind": "photo",
+      "id": 20106766,
+      "photographer": "Mario A"
+    }
+  },
+  {
+    "day": 59,
+    "date_str": "2026-12-19",
+    "slot": "reel2",
+    "time_est": "5:00 PM ET",
+    "utc_hour": 22,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797717600,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "Trying To Take A Serious Photo",
+    "hook": "TRYING TO TAKE A SERIOUS PHOTO",
+    "payoff": "20 majestic shots deleted. 1 tongue-out chaos photo kept forever.",
+    "source": {
+      "kind": "photo",
+      "id": 13867933,
+      "photographer": "Luis Quintero"
+    },
+    "duration": 12,
+    "caption": "Photogenic? Depends on the millisecond. 📸😂\n\nShow us your goofiest photo!\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdlove #velcrodog #gsdcommunity #shepherdlife #dogmemes"
+  },
+  {
+    "day": 59,
+    "date_str": "2026-12-19",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797726600,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "Saturday Morning Walk Club",
+    "image_path": "content_assets/b2_036_1219_evening.jpg",
+    "caption": "Saturday morning walk club! ☀️ Did you hit the trail early or sleep in with a 90-pound space heater?\n\n#germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog #gsdcommunity",
+    "pexels": {
+      "kind": "photo",
+      "id": 7348613,
+      "photographer": "RDNE Stock project"
+    }
+  },
+  {
+    "day": 59,
+    "date_str": "2026-12-19",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797733800,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: They Can Detect Tiny Scent Traces",
+    "hook": "FACT: THEY CAN DETECT TINY SCENT TRACES",
+    "payoff": "Search-and-rescue shepherds can follow trails hours after someone walked past.",
+    "source": {
+      "kind": "photo",
+      "id": 37385947,
+      "photographer": "FOX ^.ᆽ.^= ∫"
+    },
+    "duration": 12,
+    "caption": "Real-life heroes. 🛡️\n\nHave you seen K9 SAR demos?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#pointyearsclub #germanshepherdmom #gsdworld #funnydogvideos #workingdog"
+  },
+  {
+    "day": 60,
+    "date_str": "2026-12-20",
+    "slot": "morning",
+    "time_est": "9:00 AM ET",
+    "utc_hour": 14,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797775200,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "The Side-Eye Of Judgment",
+    "image_path": "content_assets/b2_037_1220_morning.jpg",
+    "caption": "You stopped petting him to answer one text message. The side-eye you just received could freeze water. 👀😂\n\nDoes your shepherd give you the silent side-eye?\n\n#germanshepherdmom #gsdworld #funnydogvideos #germanshepherd #gsd",
+    "pexels": {
+      "kind": "photo",
+      "id": 1111530,
+      "photographer": "lil artsy"
+    }
+  },
+  {
+    "day": 60,
+    "date_str": "2026-12-20",
+    "slot": "reel1",
+    "time_est": "11:30 AM ET",
+    "utc_hour": 16,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797784200,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "When Someone Rings A Tv Doorbell",
+    "hook": "WHEN SOMEONE RINGS A TV DOORBELL",
+    "payoff": "Your shepherd: 'I don't care if it's Netflix, someone's at the door.'",
+    "source": {
+      "kind": "photo",
+      "id": 37149337,
+      "photographer": "Miguel Cörstges"
+    },
+    "duration": 12,
+    "caption": "TV doorbells should be illegal in GSD homes. 📺🚨\n\nDoes yours bark at TV dogs too?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdlove #velcrodog #gsdcommunity #shepherdlife #dogmemes"
+  },
+  {
+    "day": 60,
+    "date_str": "2026-12-20",
+    "slot": "afternoon",
+    "time_est": "1:30 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797791400,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "More Than A Pet",
+    "image_path": "content_assets/b2_038_1220_afternoon.jpg",
+    "caption": "To the world, they're a dog. To us, they're our shadow, our therapist, and our best friend. ❤️\n\nTag someone who gets it.\n\n#foreverinmyheart #gsdtribute #souldog #germanshepherd #gsd",
+    "pexels": {
+      "kind": "photo",
+      "id": 32572659,
+      "photographer": "Сергей ЮССтудия"
+    }
+  },
+  {
+    "day": 60,
+    "date_str": "2026-12-20",
+    "slot": "reel2",
+    "time_est": "5:00 PM ET",
+    "utc_hour": 22,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797804000,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: Play Bows Mean 'I'M Friendly'",
+    "hook": "FACT: PLAY BOWS MEAN 'I'M FRIENDLY'",
+    "payoff": "Dropping front elbows low with a wagging tail is universal dog language for play.",
+    "source": {
+      "kind": "photo",
+      "id": 7419312,
+      "photographer": "Rajesh S  Balouria"
+    },
+    "duration": 12,
+    "caption": "Pure joy invitation. 🐶\n\nDoes yours do the big play bow?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#pointyearsclub #germanshepherdmom #gsdworld #funnydogvideos #workingdog"
+  },
+  {
+    "day": 60,
+    "date_str": "2026-12-20",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797813000,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "Winter Coat Grooming Tip",
+    "image_path": "content_assets/b2_039_1220_evening.jpg",
+    "caption": "Never shave a German Shepherd's double coat—even for mats. Brush out the loose undercoat with an undercoat rake instead so the natural insulation stays intact! 🐾\n\nHow often do you brush yours?\n\n#funnydogvideos #gsdears #germanshepherdpuppy #shepherdears #gsdpuppylove",
+    "pexels": {
+      "kind": "photo",
+      "id": 31413796,
+      "photographer": "Dominik Gryzbon"
+    }
+  },
+  {
+    "day": 60,
+    "date_str": "2026-12-20",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797820200,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Freeze A Stuffed Kong For Busy Hours",
+    "hook": "TIP: FREEZE A STUFFED KONG FOR BUSY HOURS",
+    "payoff": "Blend plain yogurt, kibble, or pumpkin and freeze overnight for 30 minutes of quiet focus.",
+    "source": {
+      "kind": "photo",
+      "id": 5732387,
+      "photographer": "Natalie Birdy"
+    },
+    "duration": 12,
+    "caption": "Instant peaceful work call! ❄️\n\nWhat's your favorite Kong filling?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdmom #gsdworld #funnydogvideos #workingdog #gsdheritage"
+  },
+  {
+    "day": 61,
+    "date_str": "2026-12-21",
+    "slot": "morning",
+    "time_est": "7:30 AM ET",
+    "utc_hour": 12,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797856200,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "Shortest Day, Longest Shadow",
+    "image_path": "content_assets/b2_040_1221_morning.jpg",
+    "caption": "Happy Winter Solstice! Even on the shortest day of the year, your German Shepherd shadow is still 100% attached to your heels. ❄️🐾\n\nHow cold is it where you're walking today?\n\n#gsdworld #funnydogvideos #germanshepherd #gsd #gsdlife",
+    "pexels": {
+      "kind": "photo",
+      "id": 29393456,
+      "photographer": "B4byBif3"
+    }
+  },
+  {
+    "day": 61,
+    "date_str": "2026-12-21",
+    "slot": "reel1",
+    "time_est": "10:30 AM ET",
+    "utc_hour": 15,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797867000,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: Long Coats Are A Recessive Gene",
+    "hook": "FACT: LONG COATS ARE A RECESSIVE GENE",
+    "payoff": "Plush long-haired German Shepherds carry a natural recessive coat gene.",
+    "source": {
+      "kind": "photo",
+      "id": 7570610,
+      "photographer": "Gina Longoria"
+    },
+    "duration": 12,
+    "caption": "Extra fluff, extra love. ✨\n\nShort coat or long coat team?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#pointyearsclub #germanshepherdmom #gsdworld #funnydogvideos #workingdog"
+  },
+  {
+    "day": 61,
+    "date_str": "2026-12-21",
+    "slot": "afternoon",
+    "time_est": "1:00 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797876000,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "First Snow Wonder",
+    "image_path": "content_assets/b2_041_1221_afternoon.jpg",
+    "caption": "Watching a German Shepherd experience snow is pure magic—ears up, nose down, pure joy. ❄️🖤\n\nDoes your dog love snow or prefer the fireplace?\n\n#gsdtribute #souldog #germanshepherd #gsd #unconditionallove",
+    "pexels": {
+      "kind": "photo",
+      "id": 15279804,
+      "photographer": "Julissa Pires"
+    }
+  },
+  {
+    "day": 61,
+    "date_str": "2026-12-21",
+    "slot": "reel2",
+    "time_est": "4:30 PM ET",
+    "utc_hour": 21,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797888600,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "The Dramatic Flop",
+    "hook": "THE DRAMATIC FLOP",
+    "payoff": "Doesn't want to leave the park? Instantly becomes 200 pounds of jelly.",
+    "source": {
+      "kind": "photo",
+      "id": 9866844,
+      "photographer": "Diana ✨"
+    },
+    "duration": 12,
+    "caption": "Passive resistance masterclass. 🌳😂\n\nEver had to carry yours inside?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdcommunity #shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub"
+  },
+  {
+    "day": 61,
+    "date_str": "2026-12-21",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797899400,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "Show Us Your Winter Shepherd",
+    "image_path": "content_assets/b2_042_1221_evening.jpg",
+    "caption": "Winter is officially here! ❄️ Drop a snowy or cozy sweater photo of your shepherd in the comments!\n\n#gsdears #germanshepherdpuppy #shepherdears #gsdpuppylove #landsharkpuppy",
+    "pexels": {
+      "kind": "photo",
+      "id": 15279809,
+      "photographer": "Julissa Pires"
+    }
+  },
+  {
+    "day": 61,
+    "date_str": "2026-12-21",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797906600,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Trim Nails Before They Click",
+    "hook": "TIP: TRIM NAILS BEFORE THEY CLICK",
+    "payoff": "If nails tap on hardwood floors, they're pushing toes out of alignment—tiny weekly trims help.",
+    "source": {
+      "kind": "photo",
+      "id": 28571822,
+      "photographer": "Bulat843 🌙"
+    },
+    "duration": 12,
+    "caption": "Healthy nails = healthy posture. ✂️\n\nClippers or grinder team?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdworld #funnydogvideos #workingdog #gsdheritage #canislupus"
+  },
+  {
+    "day": 62,
+    "date_str": "2026-12-22",
+    "slot": "morning",
+    "time_est": "7:30 AM ET",
+    "utc_hour": 12,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797942600,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "The Wrapping Paper Supervisor",
+    "image_path": "content_assets/b2_043_1222_morning.jpg",
+    "caption": "Trying to wrap gifts on the floor with a German Shepherd is a full-contact sport. 🎁😂\n\nWho else has a 'helpful' wrapping assistant?\n\n#funnydogvideos #germanshepherd #gsd #gsdlife #germanshepherdfunny",
+    "pexels": {
+      "kind": "photo",
+      "id": 16337794,
+      "photographer": "Irina Solianyk"
+    }
+  },
+  {
+    "day": 62,
+    "date_str": "2026-12-22",
+    "slot": "reel1",
+    "time_est": "10:30 AM ET",
+    "utc_hour": 15,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797953400,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Socialize With Neutral Observation",
+    "hook": "TIP: SOCIALIZE WITH NEUTRAL OBSERVATION",
+    "payoff": "Sitting calmly on a bench watching bikes and people beats chaotic dog-park greetings.",
+    "source": {
+      "kind": "photo",
+      "id": 29184104,
+      "photographer": "Paul Groom Photography Bristol"
+    },
+    "duration": 12,
+    "caption": "Neutrality is true confidence. 🪑\n\nWhat's your favorite people-watching spot?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdmom #gsdworld #funnydogvideos #workingdog #gsdheritage"
+  },
+  {
+    "day": 62,
+    "date_str": "2026-12-22",
+    "slot": "afternoon",
+    "time_est": "1:00 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797962400,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "The Greatest Gift On Four Paws",
+    "image_path": "content_assets/b2_044_1222_afternoon.jpg",
+    "caption": "You can't wrap loyalty, laughter, and unconditional love—it just comes with four paws and upright ears. 🎁❤️\n\nWhat's your shepherd getting under the tree?\n\n#souldog #germanshepherd #gsd #unconditionallove #rainbowbridge",
+    "pexels": {
+      "kind": "photo",
+      "id": 7268587,
+      "photographer": "Thirdman"
+    }
+  },
+  {
+    "day": 62,
+    "date_str": "2026-12-22",
+    "slot": "reel2",
+    "time_est": "4:30 PM ET",
+    "utc_hour": 21,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797975000,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: They Learn Routines By Time Of Day",
+    "hook": "FACT: THEY LEARN ROUTINES BY TIME OF DAY",
+    "payoff": "Shepherds track household patterns—walk time, dinner time, even when cars pull in.",
+    "source": {
+      "kind": "photo",
+      "id": 7348627,
+      "photographer": "RDNE Stock project"
+    },
+    "duration": 12,
+    "caption": "Furry timekeepers. ⏰\n\nDoes yours know the exact dinner minute?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdworld #funnydogvideos #workingdog #gsdheritage #canislupus"
+  },
+  {
+    "day": 62,
+    "date_str": "2026-12-22",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797985800,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "Pick One For Your Shepherd",
+    "image_path": "content_assets/b2_045_1222_evening.jpg",
+    "caption": "If your shepherd could choose one holiday treat:\n\n1️⃣ Peanut butter biscuit\n2️⃣ New squeaky plush\n3️⃣ Extra-long hike with you\n\nWhich one wins? 👇\n\n#velcrodog #gsdcommunity #shepherdlife #dogmemes #germanshepherdoftheday",
+    "pexels": {
+      "kind": "photo",
+      "id": 36607065,
+      "photographer": "Mike Art 🎥 Visual Creator | Photography and Video 📸"
+    }
+  },
+  {
+    "day": 62,
+    "date_str": "2026-12-22",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1797993000,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "Eating Anything Crunchy",
+    "hook": "EATING ANYTHING CRUNCHY",
+    "payoff": "Carrots, ice cubes, chips—your personal audio engineer is right behind you.",
+    "source": {
+      "kind": "photo",
+      "id": 30714403,
+      "photographer": "Lauma Augstkalne"
+    },
+    "duration": 12,
+    "caption": "Crunchy tax is mandatory. 🥕🐾\n\nWhat's your dog's favorite crunch?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#dogmemes #germanshepherdoftheday #pointyearsclub #germanshepherdmom #gsdworld"
+  },
+  {
+    "day": 63,
+    "date_str": "2026-12-23",
+    "slot": "morning",
+    "time_est": "7:30 AM ET",
+    "utc_hour": 12,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798029000,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "Delivery Truck Season",
+    "image_path": "content_assets/b2_046_1223_morning.jpg",
+    "caption": "December means ten times more delivery trucks—and your German Shepherd's security shift just went into overtime. 📦🚨\n\nDoes yours bark at boxes or inspect every single one?\n\n#germanshepherd #gsd #gsdlife #germanshepherdfunny #gsdhumor",
+    "pexels": {
+      "kind": "photo",
+      "id": 34472545,
+      "photographer": "Ty Nguyễn"
+    }
+  },
+  {
+    "day": 63,
+    "date_str": "2026-12-23",
+    "slot": "reel1",
+    "time_est": "10:30 AM ET",
+    "utc_hour": 15,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798039800,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Check Collar Fit On Growing Pups",
+    "hook": "TIP: CHECK COLLAR FIT ON GROWING PUPS",
+    "payoff": "You should always fit two fingers comfortably under the collar as winter fluff and muscle grow.",
+    "source": {
+      "kind": "photo",
+      "id": 6209944,
+      "photographer": "Yan Krukau"
+    },
+    "duration": 12,
+    "caption": "Quick two-finger check! 📏\n\nWhen did you last check fit?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdworld #funnydogvideos #workingdog #gsdheritage #canislupus"
+  },
+  {
+    "day": 63,
+    "date_str": "2026-12-23",
+    "slot": "afternoon",
+    "time_est": "1:00 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798048800,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "Home Is Where The Shepherd Is",
+    "image_path": "content_assets/b2_047_1223_afternoon.jpg",
+    "caption": "No matter where you travel this week, home is simply wherever that familiar pair of ears greets you. 🏡🖤\n\n#germanshepherd #gsd #unconditionallove #rainbowbridge #germanshepherdforever",
+    "pexels": {
+      "kind": "photo",
+      "id": 12839227,
+      "photographer": "veeru edits"
+    }
+  },
+  {
+    "day": 63,
+    "date_str": "2026-12-23",
+    "slot": "reel2",
+    "time_est": "4:30 PM ET",
+    "utc_hour": 21,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798061400,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: Sniffing Lowers Heart Rate",
+    "hook": "FACT: SNIFFING LOWERS HEART RATE",
+    "payoff": "Slow sniff walks naturally calm excited dogs and reduce stress.",
+    "source": {
+      "kind": "photo",
+      "id": 12950201,
+      "photographer": "Ruhit Ramzan"
+    },
+    "duration": 12,
+    "caption": "Nature's chill pill. 🌿\n\nLet them read the neighborhood news!\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#funnydogvideos #workingdog #gsdheritage #canislupus #shepherdpower"
+  },
+  {
+    "day": 63,
+    "date_str": "2026-12-23",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798072200,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "Traveling With Your GSD?",
+    "image_path": "content_assets/b2_048_1223_evening.jpg",
+    "caption": "Holiday road trip tip: bring their familiar blanket, pack extra water, and take a 10-minute sniff break every 2–3 hours. 🚗🐾\n\nStaying home or hitting the road this week?\n\n#gsdcommunity #shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub",
+    "pexels": {
+      "kind": "photo",
+      "id": 33430641,
+      "photographer": "Ty Nguyễn"
+    }
+  },
+  {
+    "day": 63,
+    "date_str": "2026-12-23",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798079400,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "When You Come Home After 5 Minutes",
+    "hook": "WHEN YOU COME HOME AFTER 5 MINUTES",
+    "payoff": "Your shepherd acts like you survived a 4-year expedition.",
+    "source": {
+      "kind": "photo",
+      "id": 14935773,
+      "photographer": "Saleh  Bakhshiyev"
+    },
+    "duration": 12,
+    "caption": "Best welcome home committee on the planet. ❤️🐾\n\nDoes yours bring a shoe or toy to greet you?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdoftheday #pointyearsclub #germanshepherdmom #gsdworld #funnydogvideos"
+  },
+  {
+    "day": 64,
+    "date_str": "2026-12-24",
+    "slot": "morning",
+    "time_est": "7:30 AM ET",
+    "utc_hour": 12,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798115400,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "Santa Paws Is Watching",
+    "image_path": "content_assets/b2_049_1224_morning.jpg",
+    "caption": "He chewed one shoe in March, barked at a leaf in July, and stole bacon in October... still 100% on the Nice List. 🎅🐾\n\nIs your shepherd on the Naughty or Nice list?\n\n#gsd #gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove",
+    "pexels": {
+      "kind": "photo",
+      "id": 13181523,
+      "photographer": "Rajesh S  Balouria"
+    }
+  },
+  {
+    "day": 64,
+    "date_str": "2026-12-24",
+    "slot": "reel1",
+    "time_est": "10:30 AM ET",
+    "utc_hour": 15,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798126200,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Build A Calm Doorway Routine",
+    "hook": "TIP: BUILD A CALM DOORWAY ROUTINE",
+    "payoff": "Ask for a quick 'sit' before clipping the leash—calm exits lead to calmer walks.",
+    "source": {
+      "kind": "photo",
+      "id": 17786596,
+      "photographer": "Anastasiya Badun"
+    },
+    "duration": 12,
+    "caption": "Set the tone before stepping out. 🚪\n\nDoes yours wait at the door?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#funnydogvideos #workingdog #gsdheritage #canislupus #shepherdpower"
+  },
+  {
+    "day": 64,
+    "date_str": "2026-12-24",
+    "slot": "afternoon",
+    "time_est": "1:00 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798135200,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "Christmas Eve By The Fire",
+    "image_path": "content_assets/b2_050_1224_afternoon.jpg",
+    "caption": "Warm lights, quiet house, and a loyal German Shepherd curled up at your feet. Nothing beats a Christmas Eve with the pack. 🎄❤️\n\n#gsd #unconditionallove #rainbowbridge #germanshepherdforever #gsdlovers",
+    "pexels": {
+      "kind": "photo",
+      "id": 6606825,
+      "photographer": "KATRIN  BOLOVTSOVA"
+    }
+  },
+  {
+    "day": 64,
+    "date_str": "2026-12-24",
+    "slot": "reel2",
+    "time_est": "4:30 PM ET",
+    "utc_hour": 21,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798147800,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "The Mud Puddle Magnet",
+    "hook": "THE MUD PUDDLE MAGNET",
+    "payoff": "Dry field: 99%. One tiny mud puddle: 1%. Guess where he lays down.",
+    "source": {
+      "kind": "photo",
+      "id": 18196552,
+      "photographer": "Daniil Kondrashin"
+    },
+    "duration": 12,
+    "caption": "Straight for the mud, every time. 🐾😂\n\nBath time incoming!\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdoftheday #pointyearsclub #germanshepherdmom #gsdworld #funnydogvideos"
+  },
+  {
+    "day": 64,
+    "date_str": "2026-12-24",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798158600,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "Night Before Christmas Pack Check",
+    "image_path": "content_assets/b2_051_1224_evening.jpg",
+    "caption": "Happy Christmas Eve from German Shepherd Co! 🎄🐾 Drop your shepherd's name below so we can wish them a Merry Christmas!\n\n#gsdpuppylove #landsharkpuppy #germanshepherdworld #dogearsofinstagram #gsdlovers",
+    "pexels": {
+      "kind": "photo",
+      "id": 7348604,
+      "photographer": "RDNE Stock project"
+    }
+  },
+  {
+    "day": 64,
+    "date_str": "2026-12-24",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798165800,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: They Communicate With Tail Angle",
+    "hook": "FACT: THEY COMMUNICATE WITH TAIL ANGLE",
+    "payoff": "A relaxed low curve vs a stiff high alert tail tells you everything about their mood.",
+    "source": {
+      "kind": "photo",
+      "id": 36606714,
+      "photographer": "Mike Art 🎥 Visual Creator | Photography and Video 📸"
+    },
+    "duration": 12,
+    "caption": "Learn their tail language. 🐕\n\nWhat's your dog's happy wag?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdheritage #canislupus #shepherdpower #germanshepherd #gsdguarddog"
+  },
+  {
+    "day": 65,
+    "date_str": "2026-12-25",
+    "slot": "morning",
+    "time_est": "7:30 AM ET",
+    "utc_hour": 12,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798201800,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "Unwrapping Level: Expert",
+    "image_path": "content_assets/b2_052_1225_morning.jpg",
+    "caption": "Who needs scissors when a German Shepherd can shred wrapping paper in 1.4 seconds flat? 🎁😂\n\nDid your dog open their own presents today?\n\n#gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog",
+    "pexels": {
+      "kind": "photo",
+      "id": 25797685,
+      "photographer": "Jorge Zaldívar Marroquín"
+    }
+  },
+  {
+    "day": 65,
+    "date_str": "2026-12-25",
+    "slot": "reel1",
+    "time_est": "10:30 AM ET",
+    "utc_hour": 15,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798212600,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: White Shepherds Are A Real Line",
+    "hook": "FACT: WHITE SHEPHERDS ARE A REAL LINE",
+    "payoff": "The white coat comes from a recessive gene—not albinism—with dark eyes and noses.",
+    "source": {
+      "kind": "photo",
+      "id": 17820916,
+      "photographer": "Anirudha Rasane"
+    },
+    "duration": 12,
+    "caption": "Snow-white beauties. 🤍\n\nEver seen a white shepherd in person?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#workingdog #gsdheritage #canislupus #shepherdpower #germanshepherd"
+  },
+  {
+    "day": 65,
+    "date_str": "2026-12-25",
+    "slot": "afternoon",
+    "time_est": "1:00 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798221600,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "Merry Christmas From The Pack",
+    "image_path": "content_assets/b2_053_1225_afternoon.jpg",
+    "caption": "Wishing every German Shepherd mom, dad, and loyal four-legged guardian a joyful, peaceful Christmas Day! 🎄🖤🐾\n\n#unconditionallove #rainbowbridge #germanshepherdforever #gsdlovers #germanshepherdoftheday",
+    "pexels": {
+      "kind": "photo",
+      "id": 6568497,
+      "photographer": "cottonbro studio"
+    }
+  },
+  {
+    "day": 65,
+    "date_str": "2026-12-25",
+    "slot": "reel2",
+    "time_est": "4:30 PM ET",
+    "utc_hour": 21,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798234200,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Keep Holiday Trash Secure",
+    "hook": "TIP: KEEP HOLIDAY TRASH SECURE",
+    "payoff": "Wrappers, foil, and leftovers smell irresistible—use a lidded bin or closed pantry door.",
+    "source": {
+      "kind": "photo",
+      "id": 18749538,
+      "photographer": "Cre8ive Engine"
+    },
+    "duration": 12,
+    "caption": "Prevention beats an emergency vet visit. 🗑️\n\nStay safe this season!\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdheritage #canislupus #shepherdpower #germanshepherd #gsdguarddog"
+  },
+  {
+    "day": 65,
+    "date_str": "2026-12-25",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798245000,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "Show Us Their Christmas Gift",
+    "image_path": "content_assets/b2_054_1225_evening.jpg",
+    "caption": "Christmas photo thread! 📸 Show us your shepherd with their new toy, treat, or holiday bandana today!\n\n#landsharkpuppy #germanshepherdworld #dogearsofinstagram #gsdlovers #germanshepherd",
+    "pexels": {
+      "kind": "photo",
+      "id": 36758422,
+      "photographer": "Jairo Chaves"
+    }
+  },
+  {
+    "day": 65,
+    "date_str": "2026-12-25",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798252200,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "Giving A New Toy",
+    "hook": "GIVING A NEW TOY",
+    "payoff": "Minutes to destroy 'indestructible' plush: 4 minutes, 12 seconds.",
+    "source": {
+      "kind": "photo",
+      "id": 33881707,
+      "photographer": "Vladimir Srajber"
+    },
+    "duration": 12,
+    "caption": "A new household record. 🧸😂\n\nHow long do plush toys last at your house?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdmom #gsdworld #funnydogvideos #germanshepherd #gsd"
+  },
+  {
+    "day": 66,
+    "date_str": "2026-12-26",
+    "slot": "morning",
+    "time_est": "9:00 AM ET",
+    "utc_hour": 14,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798293600,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "Post-Holiday Nap Champion",
+    "image_path": "content_assets/b2_055_1226_morning.jpg",
+    "caption": "Too much excitement, too many belly rubs, zero energy left. Official post-holiday nap mode activated. 😴🐾\n\nHow wiped out is your shepherd today?\n\n#germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog #gsdcommunity",
+    "pexels": {
+      "kind": "photo",
+      "id": 14787485,
+      "photographer": "Mohan Nannapaneni"
+    }
+  },
+  {
+    "day": 66,
+    "date_str": "2026-12-26",
+    "slot": "reel1",
+    "time_est": "11:30 AM ET",
+    "utc_hour": 16,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798302600,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Practice Handling Paws & Ears Early",
+    "hook": "TIP: PRACTICE HANDLING PAWS & EARS EARLY",
+    "payoff": "Gently touch toes, ears, and teeth with treats so vet exams and nail trims stay stress-free.",
+    "source": {
+      "kind": "photo",
+      "id": 15279817,
+      "photographer": "Julissa Pires"
+    },
+    "duration": 12,
+    "caption": "Make handling fun! 🩺\n\nHow is yours at the vet?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdheritage #canislupus #shepherdpower #germanshepherd #gsdguarddog"
+  },
+  {
+    "day": 66,
+    "date_str": "2026-12-26",
+    "slot": "afternoon",
+    "time_est": "1:30 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798309800,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "Forever Grateful For This Breed",
+    "image_path": "content_assets/b2_056_1226_afternoon.jpg",
+    "caption": "Holidays remind us what matters most—and for shepherd people, that always includes a loyal friend by our side. 🤍\n\n#rainbowbridge #germanshepherdforever #gsdlovers #germanshepherdoftheday #shepherdlove",
+    "pexels": {
+      "kind": "photo",
+      "id": 36214885,
+      "photographer": "Daniel Coker"
+    }
+  },
+  {
+    "day": 66,
+    "date_str": "2026-12-26",
+    "slot": "reel2",
+    "time_est": "5:00 PM ET",
+    "utc_hour": 22,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798322400,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: Bite Force Serves Working Roles",
+    "hook": "FACT: BITE FORCE SERVES WORKING ROLES",
+    "payoff": "Strong jaws were shaped for holding equipment and protection work—yet they carry eggs gently.",
+    "source": {
+      "kind": "photo",
+      "id": 11374063,
+      "photographer": "Rahul K Suresh"
+    },
+    "duration": 12,
+    "caption": "Power with self-control. 💪\n\nHow gentle is your shepherd?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#canislupus #shepherdpower #germanshepherd #gsdguarddog #gsdtraining"
+  },
+  {
+    "day": 66,
+    "date_str": "2026-12-26",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798331400,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "What Was Their Favorite Gift?",
+    "image_path": "content_assets/b2_057_1226_evening.jpg",
+    "caption": "Day-after check-in: which toy or treat won Christmas in your house this year? 🎁👇\n\n#germanshepherdoftheday #pointyearsclub #germanshepherdmom #gsdworld #funnydogvideos",
+    "pexels": {
+      "kind": "photo",
+      "id": 7268588,
+      "photographer": "Thirdman"
+    }
+  },
+  {
+    "day": 66,
+    "date_str": "2026-12-26",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798338600,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "When You Touch Your Car Keys",
+    "hook": "WHEN YOU TOUCH YOUR CAR KEYS",
+    "payoff": "Shepherd: already sitting by the garage door in full harness.",
+    "source": {
+      "kind": "photo",
+      "id": 13042723,
+      "photographer": "Aliaksei Semirski"
+    },
+    "duration": 12,
+    "caption": "Car ride radar is unmatched. 🚗🐾\n\nWho else has a ride-or-die co-pilot?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdworld #funnydogvideos #germanshepherd #gsd #gsdlife"
+  },
+  {
+    "day": 67,
+    "date_str": "2026-12-27",
+    "slot": "morning",
+    "time_est": "9:00 AM ET",
+    "utc_hour": 14,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798380000,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "The Box Inspector",
+    "image_path": "content_assets/b2_058_1227_morning.jpg",
+    "caption": "Empty cardboard boxes everywhere—and every single one requires a thorough 5-minute sniff inspection. 📦🐕\n\nDoes your shepherd shred cardboard boxes too?\n\n#gsdhumor #germanshepherdlove #velcrodog #gsdcommunity #shepherdlife",
+    "pexels": {
+      "kind": "photo",
+      "id": 13081401,
+      "photographer": "Amar  Preciado"
+    }
+  },
+  {
+    "day": 67,
+    "date_str": "2026-12-27",
+    "slot": "reel1",
+    "time_est": "11:30 AM ET",
+    "utc_hour": 16,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798389000,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Warm Up Senior Dogs Slowly",
+    "hook": "TIP: WARM UP SENIOR DOGS SLOWLY",
+    "payoff": "Start winter walks at an easy pace for 5 minutes so stiff joints loosen up comfortably.",
+    "source": {
+      "kind": "photo",
+      "id": 10294325,
+      "photographer": "molochkomolochko"
+    },
+    "duration": 12,
+    "caption": "Take care of those frosted muzzles! 🤍\n\nHow's your senior handling the cold?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#canislupus #shepherdpower #germanshepherd #gsdguarddog #gsdtraining"
+  },
+  {
+    "day": 67,
+    "date_str": "2026-12-27",
+    "slot": "afternoon",
+    "time_est": "1:30 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798396200,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "Always On The Same Team",
+    "image_path": "content_assets/b2_059_1227_afternoon.jpg",
+    "caption": "Through every season, every milestone, and every quiet Sunday—nobody backs you up like a German Shepherd. 🛡️🖤\n\n#gentlegiant #guardiandog #germanshepherdfamily #foreverinmyheart #gsdtribute",
+    "pexels": {
+      "kind": "photo",
+      "id": 18487426,
+      "photographer": "Marian Havenga"
+    }
+  },
+  {
+    "day": 67,
+    "date_str": "2026-12-27",
+    "slot": "reel2",
+    "time_est": "5:00 PM ET",
+    "utc_hour": 22,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798408800,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "The Sideways Crab Run",
+    "hook": "THE SIDEWAYS CRAB RUN",
+    "payoff": "When a German Shepherd gets too excited and runs sideways.",
+    "source": {
+      "kind": "photo",
+      "id": 15279808,
+      "photographer": "Julissa Pires"
+    },
+    "duration": 12,
+    "caption": "Pure joy in motion. 🦀😂\n\nDoes yours do the sideways hop?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdworld #funnydogvideos #germanshepherd #gsd #gsdlife"
+  },
+  {
+    "day": 67,
+    "date_str": "2026-12-27",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798417800,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "Sunday Pack Check-In",
+    "image_path": "content_assets/b2_060_1227_evening.jpg",
+    "caption": "Last Sunday of the year! 🐾 Drop a 🖤 and share one favorite memory with your shepherd from 2026!\n\n#dogearsofinstagram #gsdlovers #germanshepherd #gsd #gsdlife",
+    "pexels": {
+      "kind": "photo",
+      "id": 18058223,
+      "photographer": "Nano Erdozain"
+    }
+  },
+  {
+    "day": 67,
+    "date_str": "2026-12-27",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798425000,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: They Dream In Rem Sleep",
+    "hook": "FACT: THEY DREAM IN REM SLEEP",
+    "payoff": "Twitches, soft woofs, and running paws mean your shepherd is dreaming—often about you.",
+    "source": {
+      "kind": "photo",
+      "id": 5957237,
+      "photographer": "Kanashi"
+    },
+    "duration": 12,
+    "caption": "Sweet shepherd dreams. 😴\n\nDoes yours bark in their sleep?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherd #gsdguarddog #gsdtraining #schutzhund #k9unit"
+  },
+  {
+    "day": 68,
+    "date_str": "2026-12-28",
+    "slot": "morning",
+    "time_est": "7:30 AM ET",
+    "utc_hour": 12,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798461000,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "The Zoomies Forecast",
+    "image_path": "content_assets/b2_061_1228_morning.jpg",
+    "caption": "Forecast for today: 100% chance of sudden indoor zoomies at 8:45 PM for absolutely no reason. 💨😂\n\nWhat time do zoomies hit your living room?\n\n#germanshepherdlove #velcrodog #gsdcommunity #shepherdlife #dogmemes",
+    "pexels": {
+      "kind": "photo",
+      "id": 7119301,
+      "photographer": "Srombi Christian"
+    }
+  },
+  {
+    "day": 68,
+    "date_str": "2026-12-28",
+    "slot": "reel1",
+    "time_est": "10:30 AM ET",
+    "utc_hour": 15,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798471800,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "Sharing The Couch With A Gsd",
+    "hook": "SHARING THE COUCH WITH A GSD",
+    "payoff": "You get 8 inches of armrest. He gets three cushions and a pillow.",
+    "source": {
+      "kind": "photo",
+      "id": 32500052,
+      "photographer": "Green odette"
+    },
+    "duration": 12,
+    "caption": "Fair trade, apparently. 🛋️🐾\n\nWho rules your living room?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdworld #funnydogvideos #germanshepherd #gsd #gsdlife"
+  },
+  {
+    "day": 68,
+    "date_str": "2026-12-28",
+    "slot": "afternoon",
+    "time_est": "1:00 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798480800,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "Loyalty That Never Ages",
+    "image_path": "content_assets/b2_062_1228_afternoon.jpg",
+    "caption": "Puppies bring chaos, adults bring confidence, seniors bring pure grace. Every stage of a German Shepherd is a gift. 🐾\n\n#guardiandog #germanshepherdfamily #foreverinmyheart #gsdtribute #workingdog",
+    "pexels": {
+      "kind": "photo",
+      "id": 5954278,
+      "photographer": "Brixiv"
+    }
+  },
+  {
+    "day": 68,
+    "date_str": "2026-12-28",
+    "slot": "reel2",
+    "time_est": "4:30 PM ET",
+    "utc_hour": 21,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798493400,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: Coat Colors Shift As Puppies Grow",
+    "hook": "FACT: COAT COLORS SHIFT AS PUPPIES GROW",
+    "payoff": "Many black-and-tan pups are born nearly black and brighten as they mature.",
+    "source": {
+      "kind": "photo",
+      "id": 16221049,
+      "photographer": "Alejandra Montenegro"
+    },
+    "duration": 12,
+    "caption": "Puppy glow-ups are wild! 📸\n\nDid your dog's coat change?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherd #gsdguarddog #gsdtraining #schutzhund #k9unit"
+  },
+  {
+    "day": 68,
+    "date_str": "2026-12-28",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798504200,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "Top 3 Shepherd Memories Of 2026",
+    "image_path": "content_assets/b2_063_1228_evening.jpg",
+    "caption": "Before the year ends: what's one thing your German Shepherd learned or mastered in 2026? 🧠👇\n\n#germanshepherdmom #gsdworld #funnydogvideos #workingdog #gsdheritage",
+    "pexels": {
+      "kind": "photo",
+      "id": 32306169,
+      "photographer": "Tomás Asurmendi"
+    }
+  },
+  {
+    "day": 68,
+    "date_str": "2026-12-28",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798511400,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Always Carry Fresh Water On Drives",
+    "hook": "TIP: ALWAYS CARRY FRESH WATER ON DRIVES",
+    "payoff": "Heated cars dehydrate dogs fast—keep a collapsible bowl in your glovebox.",
+    "source": {
+      "kind": "photo",
+      "id": 800522,
+      "photographer": "Doug Brown"
+    },
+    "duration": 12,
+    "caption": "Road-trip essential! 💧\n\nAlways pack water.\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdguarddog #gsdtraining #schutzhund #k9unit #germanshepherdclub"
+  },
+  {
+    "day": 69,
+    "date_str": "2026-12-29",
+    "slot": "morning",
+    "time_est": "7:30 AM ET",
+    "utc_hour": 12,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798547400,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "The Doorway Blockade",
+    "image_path": "content_assets/b2_064_1229_morning.jpg",
+    "caption": "You have two arms full of groceries. Your shepherd lies horizontally across the narrowest doorway in the house. 🚪😂\n\nWhy do they always pick the exact walkway?\n\n#velcrodog #gsdcommunity #shepherdlife #dogmemes #germanshepherdoftheday",
+    "pexels": {
+      "kind": "photo",
+      "id": 6568482,
+      "photographer": "cottonbro studio"
+    }
+  },
+  {
+    "day": 69,
+    "date_str": "2026-12-29",
+    "slot": "reel1",
+    "time_est": "10:30 AM ET",
+    "utc_hour": 15,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798558200,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: They Excel At Agility & Herding",
+    "hook": "FACT: THEY EXCEL AT AGILITY & HERDING",
+    "payoff": "Originally bred to patrol vast pasture borders, agility courses feel natural to them.",
+    "source": {
+      "kind": "photo",
+      "id": 35826284,
+      "photographer": "Stephen Llevares"
+    },
+    "duration": 12,
+    "caption": "Born athletes. 🏅\n\nWhat sport would yours rock?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherd #gsdguarddog #gsdtraining #schutzhund #k9unit"
+  },
+  {
+    "day": 69,
+    "date_str": "2026-12-29",
+    "slot": "afternoon",
+    "time_est": "1:00 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798567200,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "The Silent Conversation",
+    "image_path": "content_assets/b2_065_1229_afternoon.jpg",
+    "caption": "You don't need words when a shepherd tilts their head, watches your hands, and understands your mood in seconds. 🖤\n\n#germanshepherdoftheday #shepherdlove #gsdcommunity #gentlegiant #guardiandog",
+    "pexels": {
+      "kind": "photo",
+      "id": 7348528,
+      "photographer": "RDNE Stock project"
+    }
+  },
+  {
+    "day": 69,
+    "date_str": "2026-12-29",
+    "slot": "reel2",
+    "time_est": "4:30 PM ET",
+    "utc_hour": 21,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798579800,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Use One Clear Word Per Command",
+    "hook": "TIP: USE ONE CLEAR WORD PER COMMAND",
+    "payoff": "Pick 'Down' or 'Off' and stick to it across the whole family so your dog isn't guessing.",
+    "source": {
+      "kind": "photo",
+      "id": 7348856,
+      "photographer": "RDNE Stock project"
+    },
+    "duration": 12,
+    "caption": "Clear rules = confident dog. 🗣️\n\nDoes everyone use the same cues?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdguarddog #gsdtraining #schutzhund #k9unit #germanshepherdclub"
+  },
+  {
+    "day": 69,
+    "date_str": "2026-12-29",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798590600,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "Fireworks Prep Checklist",
+    "image_path": "content_assets/b2_066_1229_evening.jpg",
+    "caption": "New Year's Eve is two days away! Quick tips for sound-sensitive dogs:\n\n✅ Tire them out with an early afternoon walk\n✅ Close curtains & turn on white noise/TV\n✅ Keep ID tags & microchips updated\n\nDoes your shepherd mind fireworks or sleep right through them?\n\n#gsdworld #funnydogvideos #workingdog #gsdheritage #canislupus",
+    "pexels": {
+      "kind": "photo",
+      "id": 29822843,
+      "photographer": "Impact Dog Crates"
+    }
+  },
+  {
+    "day": 69,
+    "date_str": "2026-12-29",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798597800,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "The Ice Cube Tax",
+    "hook": "THE ICE CUBE TAX",
+    "payoff": "Open the freezer. Drop one ice cube. Watch the Olympic sprint.",
+    "source": {
+      "kind": "photo",
+      "id": 6209951,
+      "photographer": "Yan Krukau"
+    },
+    "duration": 12,
+    "caption": "Cheapest dog treat in the world. 🧊😂\n\nDoes yours love 'water cookies'?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsd #gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove"
+  },
+  {
+    "day": 70,
+    "date_str": "2026-12-30",
+    "slot": "morning",
+    "time_est": "7:30 AM ET",
+    "utc_hour": 12,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798633800,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "The 'Did You Say Walk?' Stare",
+    "image_path": "content_assets/b2_067_1230_morning.jpg",
+    "caption": "Be very careful with the W-A-L-K word unless your shoes are already laced up. 👟🐾\n\nWhat words do you have to spell out in your house?\n\n#gsdcommunity #shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub",
+    "pexels": {
+      "kind": "photo",
+      "id": 7348599,
+      "photographer": "RDNE Stock project"
+    }
+  },
+  {
+    "day": 70,
+    "date_str": "2026-12-30",
+    "slot": "reel1",
+    "time_est": "10:30 AM ET",
+    "utc_hour": 15,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798644600,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: Cold Air Boosts Scent Retention",
+    "hook": "FACT: COLD AIR BOOSTS SCENT RETENTION",
+    "payoff": "Crisp winter mornings hold ground scents longer, making walks extra exciting.",
+    "source": {
+      "kind": "photo",
+      "id": 11665365,
+      "photographer": "Inge Van den Heuvel"
+    },
+    "duration": 12,
+    "caption": "Winter sniffari mode! ❄️\n\nNotice more sniffing in cold weather?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdguarddog #gsdtraining #schutzhund #k9unit #germanshepherdclub"
+  },
+  {
+    "day": 70,
+    "date_str": "2026-12-30",
+    "slot": "afternoon",
+    "time_est": "1:00 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798653600,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "Every Walk Is An Adventure",
+    "image_path": "content_assets/b2_068_1230_afternoon.jpg",
+    "caption": "To us it's the same neighborhood loop. To them it's the greatest expedition of the day—especially with you. 🌲🖤\n\n#shepherdlove #gsdcommunity #gentlegiant #guardiandog #germanshepherdfamily",
+    "pexels": {
+      "kind": "photo",
+      "id": 35103604,
+      "photographer": "Cara Denison"
+    }
+  },
+  {
+    "day": 70,
+    "date_str": "2026-12-30",
+    "slot": "reel2",
+    "time_est": "4:30 PM ET",
+    "utc_hour": 21,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798666200,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Make Recall The Best Part Of Their Day",
+    "hook": "TIP: MAKE RECALL THE BEST PART OF THEIR DAY",
+    "payoff": "Never call your shepherd to you just to end playtime or do something unpleasant.",
+    "source": {
+      "kind": "photo",
+      "id": 6336240,
+      "photographer": "Lazaro  Rodriguez Jr"
+    },
+    "duration": 12,
+    "caption": "Keep 'Come' joyful! 🏃\n\nReward every single recall!\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdtraining #schutzhund #k9unit #germanshepherdclub #gsdnation"
+  },
+  {
+    "day": 70,
+    "date_str": "2026-12-30",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798677000,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "Share Your 2026 Best Photo",
+    "image_path": "content_assets/b2_069_1230_evening.jpg",
+    "caption": "Drop the #1 favorite photo you took of your German Shepherd in 2026! 📸 Let's see the best moments of the year.\n\n#gsd #gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove",
+    "pexels": {
+      "kind": "photo",
+      "id": 35089290,
+      "photographer": "Dmytro Glazunov"
+    }
+  },
+  {
+    "day": 70,
+    "date_str": "2026-12-30",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798684200,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "When A Stranger Pets Another Dog",
+    "hook": "WHEN A STRANGER PETS ANOTHER DOG",
+    "payoff": "Your shepherd: watching from across the street like it's a betrayal.",
+    "source": {
+      "kind": "photo",
+      "id": 9216282,
+      "photographer": "Omran Soliman"
+    },
+    "duration": 12,
+    "caption": "Loyalty is a two-way street. 👀🐾\n\nDoes yours get jealous?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog"
+  },
+  {
+    "day": 71,
+    "date_str": "2026-12-31",
+    "slot": "morning",
+    "time_est": "7:30 AM ET",
+    "utc_hour": 12,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798720200,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "New Year's Eve Bedtime: 9 PM",
+    "image_path": "content_assets/b2_070_1231_morning.jpg",
+    "caption": "Staying up till midnight? Your German Shepherd is already snoring upside down by 9:15 PM. 🥳😴\n\nAre you staying in with your dog tonight?\n\n#shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub #germanshepherdmom",
+    "pexels": {
+      "kind": "photo",
+      "id": 1996851,
+      "photographer": "Rafael Barros"
+    }
+  },
+  {
+    "day": 71,
+    "date_str": "2026-12-31",
+    "slot": "reel1",
+    "time_est": "10:30 AM ET",
+    "utc_hour": 15,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798731000,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: Senior Shepherds Stay Sharp",
+    "hook": "FACT: SENIOR SHEPHERDS STAY SHARP",
+    "payoff": "Puzzle toys and gentle training keep older shepherds mentally bright well into their teens.",
+    "source": {
+      "kind": "photo",
+      "id": 4639085,
+      "photographer": "ArtHouse Studio"
+    },
+    "duration": 12,
+    "caption": "Keep those senior brains busy. 🧠\n\nHow old is your oldest shepherd?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdtraining #schutzhund #k9unit #germanshepherdclub #gsdnation"
+  },
+  {
+    "day": 71,
+    "date_str": "2026-12-31",
+    "slot": "afternoon",
+    "time_est": "1:00 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798740000,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "Into Another Year Together",
+    "image_path": "content_assets/b2_071_1231_afternoon.jpg",
+    "caption": "New year ahead, same loyal paws beside you. Thank you for being part of our German Shepherd family in 2026! 🥂🖤\n\n#gsdcommunity #gentlegiant #guardiandog #germanshepherdfamily #foreverinmyheart",
+    "pexels": {
+      "kind": "photo",
+      "id": 26987153,
+      "photographer": "Volker Kaes"
+    }
+  },
+  {
+    "day": 71,
+    "date_str": "2026-12-31",
+    "slot": "reel2",
+    "time_est": "4:30 PM ET",
+    "utc_hour": 21,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798752600,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "Morning Stretch With A Groan",
+    "hook": "MORNING STRETCH WITH A GROAN",
+    "payoff": "The big front-leg bow accompanied by a tiny opera yawn.",
+    "source": {
+      "kind": "photo",
+      "id": 18248870,
+      "photographer": "Marian Florinel Condruz"
+    },
+    "duration": 12,
+    "caption": "Best sound of the morning. 🥱❤️\n\nDoes yours squeak when they stretch?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog"
+  },
+  {
+    "day": 71,
+    "date_str": "2026-12-31",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798763400,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "Safe & Calm New Year's Eve",
+    "image_path": "content_assets/b2_072_1231_evening.jpg",
+    "caption": "Wishing every pack a calm, safe New Year's Eve tonight! 🐾 Put on some background music, grab extra treats, and hug your shepherd close.\n\n#gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog",
+    "pexels": {
+      "kind": "photo",
+      "id": 39571624,
+      "photographer": "Raktim"
+    }
+  },
+  {
+    "day": 71,
+    "date_str": "2026-12-31",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798770600,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Give Them A Quiet Den During Parties",
+    "hook": "TIP: GIVE THEM A QUIET DEN DURING PARTIES",
+    "payoff": "Set up a crate or bedroom with white noise and a chew when guests fill the house.",
+    "source": {
+      "kind": "photo",
+      "id": 20600678,
+      "photographer": "Nothing Ahead"
+    },
+    "duration": 12,
+    "caption": "Even social dogs need a break. 🏡\n\nDoes yours love guests or prefer quiet?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#k9unit #germanshepherdclub #gsdnation #gsd #gsdlife"
+  },
+  {
+    "day": 72,
+    "date_str": "2027-01-01",
+    "slot": "morning",
+    "time_est": "7:30 AM ET",
+    "utc_hour": 12,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798806600,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "2027 Resolution: More Treats",
+    "image_path": "content_assets/b2_073_0101_morning.jpg",
+    "caption": "My German Shepherd's 2027 resolutions: 1. More cheese. 2. More tennis balls. 3. Never let you go to the bathroom alone. 😂🐾\n\n#dogmemes #germanshepherdoftheday #pointyearsclub #germanshepherdmom #gsdworld",
+    "pexels": {
+      "kind": "photo",
+      "id": 8520729,
+      "photographer": "Ave Calvar Martinez"
+    }
+  },
+  {
+    "day": 72,
+    "date_str": "2027-01-01",
+    "slot": "reel1",
+    "time_est": "10:30 AM ET",
+    "utc_hour": 15,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798817400,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "When You Say 'Who'S Here?'",
+    "hook": "WHEN YOU SAY 'WHO'S HERE?'",
+    "payoff": "Radar ears lock onto the front window in 0.05 seconds.",
+    "source": {
+      "kind": "photo",
+      "id": 11653191,
+      "photographer": "adrian vieriu"
+    },
+    "duration": 12,
+    "caption": "Instant security mode. 📡🐾\n\nWho's always first to the window?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog"
+  },
+  {
+    "day": 72,
+    "date_str": "2027-01-01",
+    "slot": "afternoon",
+    "time_est": "1:00 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798826400,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "Happy New Year, Pack!",
+    "image_path": "content_assets/b2_074_0101_afternoon.jpg",
+    "caption": "Happy 2027! Here's to 365 more days of muddy paws, upright ears, and unconditional German Shepherd love. 🎉🖤\n\n#gentlegiant #guardiandog #germanshepherdfamily #foreverinmyheart #gsdtribute",
+    "pexels": {
+      "kind": "photo",
+      "id": 35333083,
+      "photographer": "Ruben Boekeloo"
+    }
+  },
+  {
+    "day": 72,
+    "date_str": "2027-01-01",
+    "slot": "reel2",
+    "time_est": "4:30 PM ET",
+    "utc_hour": 21,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798839000,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: They Notice Emotional Tone",
+    "hook": "FACT: THEY NOTICE EMOTIONAL TONE",
+    "payoff": "Dogs distinguish stressed vs happy human voices and often respond with calming closeness.",
+    "source": {
+      "kind": "photo",
+      "id": 20600674,
+      "photographer": "Nothing Ahead"
+    },
+    "duration": 12,
+    "caption": "Empathetic companions. ❤️\n\nDoes yours comfort you when you're down?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#k9unit #germanshepherdclub #gsdnation #gsd #gsdlife"
+  },
+  {
+    "day": 72,
+    "date_str": "2027-01-01",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798849800,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "2027 Goals With Your Shepherd",
+    "image_path": "content_assets/b2_075_0101_evening.jpg",
+    "caption": "Happy New Year! 🎉 What's one goal you have with your shepherd in 2027—a new trail, a new trick, or just more playtime?\n\n#gsdheritage #canislupus #shepherdpower #germanshepherd #gsdguarddog",
+    "pexels": {
+      "kind": "photo",
+      "id": 23542086,
+      "photographer": "Mladen Šćekić"
+    }
+  },
+  {
+    "day": 72,
+    "date_str": "2027-01-01",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798857000,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Brush Teeth Or Offer Dental Chews",
+    "hook": "TIP: BRUSH TEETH OR OFFER DENTAL CHEWS",
+    "payoff": "Regular dental care keeps gums healthy and prevents expensive cleanings later.",
+    "source": {
+      "kind": "photo",
+      "id": 28704679,
+      "photographer": "Mahmoud Yahyaoui"
+    },
+    "duration": 12,
+    "caption": "Fresh breath, healthy heart! 🦷\n\nHow do you clean your dog's teeth?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdclub #gsdnation #gsd #gsdlife #germanshepherdfunny"
+  },
+  {
+    "day": 73,
+    "date_str": "2027-01-02",
+    "slot": "morning",
+    "time_est": "9:00 AM ET",
+    "utc_hour": 14,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798898400,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "The Backseat Supervisor",
+    "image_path": "content_assets/b2_076_0102_morning.jpg",
+    "caption": "You're driving, yet somehow his nose is right next to your ear checking your blind spots for squirrels. 🚗👀\n\nDoes your shepherd ride quietly or whine at every stoplight?\n\n#germanshepherdoftheday #pointyearsclub #germanshepherdmom #gsdworld #funnydogvideos",
+    "pexels": {
+      "kind": "photo",
+      "id": 36620004,
+      "photographer": "Wayne Bisset"
+    }
+  },
+  {
+    "day": 73,
+    "date_str": "2027-01-02",
+    "slot": "reel1",
+    "time_est": "11:30 AM ET",
+    "utc_hour": 16,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798907400,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: Paws Cool Through Sweat Glands",
+    "hook": "FACT: PAWS COOL THROUGH SWEAT GLANDS",
+    "payoff": "Dogs sweat mainly through paw pads and cool down primarily by panting.",
+    "source": {
+      "kind": "photo",
+      "id": 6734030,
+      "photographer": "Igor Ferreira"
+    },
+    "duration": 12,
+    "caption": "Always pack water on hikes! 💧\n\nHow much water does yours drink?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#k9unit #germanshepherdclub #gsdnation #gsd #gsdlife"
+  },
+  {
+    "day": 73,
+    "date_str": "2027-01-02",
+    "slot": "afternoon",
+    "time_est": "1:30 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798914600,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "Trust Earned Every Day",
+    "image_path": "content_assets/b2_077_0102_afternoon.jpg",
+    "caption": "A German Shepherd doesn't give trust lightly—but once you have it, it's yours for life. 🛡️🖤\n\n#guardiandog #germanshepherdfamily #foreverinmyheart #gsdtribute #souldog",
+    "pexels": {
+      "kind": "photo",
+      "id": 17901781,
+      "photographer": "Ollie Craig"
+    }
+  },
+  {
+    "day": 73,
+    "date_str": "2027-01-02",
+    "slot": "reel2",
+    "time_est": "5:00 PM ET",
+    "utc_hour": 22,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798927200,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "Stick Selection Criteria",
+    "hook": "STICK SELECTION CRITERIA",
+    "payoff": "Small stick: ignored. Entire fallen tree limb: 'I'm bringing this home.'",
+    "source": {
+      "kind": "photo",
+      "id": 13759928,
+      "photographer": "Philip Justin Mamelic"
+    },
+    "duration": 12,
+    "caption": "Go big or go home. 🌿😂\n\nWhat's the biggest stick yours found?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdhumor #germanshepherdlove #velcrodog #gsdcommunity #shepherdlife"
+  },
+  {
+    "day": 73,
+    "date_str": "2027-01-02",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798936200,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "Friday Shepherd Check-In",
+    "image_path": "content_assets/b2_078_0102_evening.jpg",
+    "caption": "First Friday of 2027! 📸 Drop a photo of your German Shepherd starting the new year strong!\n\n#canislupus #shepherdpower #germanshepherd #gsdguarddog #gsdtraining",
+    "pexels": {
+      "kind": "photo",
+      "id": 35089296,
+      "photographer": "Dmytro Glazunov"
+    }
+  },
+  {
+    "day": 73,
+    "date_str": "2027-01-02",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798943400,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Update Microchip & Id Tag Info",
+    "hook": "TIP: UPDATE MICROCHIP & ID TAG INFO",
+    "payoff": "Moved or changed phone numbers in 2026? Verify your microchip registry tonight.",
+    "source": {
+      "kind": "photo",
+      "id": 35333353,
+      "photographer": "Ruben Boekeloo"
+    },
+    "duration": 12,
+    "caption": "2-minute peace of mind. 🏷️\n\nCheck your tags today!\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdnation #gsd #gsdlife #germanshepherdfunny #gsdhumor"
+  },
+  {
+    "day": 74,
+    "date_str": "2027-01-03",
+    "slot": "morning",
+    "time_est": "9:00 AM ET",
+    "utc_hour": 14,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798984800,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "The 'Who's A Good Boy' Antenna",
+    "image_path": "content_assets/b2_079_0103_morning.jpg",
+    "caption": "Radar ears go from relaxed to 100% vertical the exact millisecond your voice goes up half an octave. 📡🥹\n\nWhat's your dog's favorite praise phrase?\n\n#pointyearsclub #germanshepherdmom #gsdworld #funnydogvideos #germanshepherd",
+    "pexels": {
+      "kind": "photo",
+      "id": 23489593,
+      "photographer": "Constanze  Marie"
+    }
+  },
+  {
+    "day": 74,
+    "date_str": "2027-01-03",
+    "slot": "reel1",
+    "time_est": "11:30 AM ET",
+    "utc_hour": 16,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1798993800,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "The Carpet Swim",
+    "hook": "THE CARPET SWIM",
+    "payoff": "Rolling upside down on the rug after dinner like a happy seal.",
+    "source": {
+      "kind": "photo",
+      "id": 12655067,
+      "photographer": "salman kazmi"
+    },
+    "duration": 12,
+    "caption": "After-dinner bliss. 🦭🐾\n\nDoes yours do the rug wiggle too?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdhumor #germanshepherdlove #velcrodog #gsdcommunity #shepherdlife"
+  },
+  {
+    "day": 74,
+    "date_str": "2027-01-03",
+    "slot": "afternoon",
+    "time_est": "1:30 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1799001000,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "Heart Of A Guardian",
+    "image_path": "content_assets/b2_080_0103_afternoon.jpg",
+    "caption": "Alert, intelligent, devoted—there's simply no other breed built quite like a German Shepherd. 🐾🖤\n\n#canislupus #shepherdpower #germanshepherd #gsdguarddog #gsdtraining",
+    "pexels": {
+      "kind": "photo",
+      "id": 11700319,
+      "photographer": "Leon"
+    }
+  },
+  {
+    "day": 74,
+    "date_str": "2027-01-03",
+    "slot": "reel2",
+    "time_est": "5:00 PM ET",
+    "utc_hour": 22,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1799013600,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: Consistency Beats Volume",
+    "hook": "FACT: CONSISTENCY BEATS VOLUME",
+    "payoff": "Short 5-minute daily sessions build stronger habits than one long weekend drill.",
+    "source": {
+      "kind": "photo",
+      "id": 15279805,
+      "photographer": "Julissa Pires"
+    },
+    "duration": 12,
+    "caption": "Little and often wins. 🎯\n\nWhat trick are you practicing?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdnation #gsd #gsdlife #germanshepherdfunny #gsdhumor"
+  },
+  {
+    "day": 74,
+    "date_str": "2027-01-03",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1799022600,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "Mental Enrichment Idea: Sniff Walk",
+    "image_path": "content_assets/b2_081_0103_evening.jpg",
+    "caption": "Try a 20-minute 'decompression walk' this weekend: long leash, zero rushing, let your shepherd sniff everything they want. 👃🐾\n\nIt tires them out faster than running!\n\n#shepherdpower #germanshepherd #gsdguarddog #gsdtraining #schutzhund",
+    "pexels": {
+      "kind": "photo",
+      "id": 28827949,
+      "photographer": "Lisá  Yakurím"
+    }
+  },
+  {
+    "day": 74,
+    "date_str": "2027-01-03",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1799029800,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Protect Coat Oils—Skip Weekly Baths",
+    "hook": "TIP: PROTECT COAT OILS—SKIP WEEKLY BATHS",
+    "payoff": "Too many baths strip natural coat oils; brush dirt out once dry and bathe only as needed.",
+    "source": {
+      "kind": "photo",
+      "id": 11999766,
+      "photographer": "Boys in Bristol Photography"
+    },
+    "duration": 12,
+    "caption": "Less bathing, shinier coat! ✨\n\nHow often does yours get a bath?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsd #gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove"
+  },
+  {
+    "day": 75,
+    "date_str": "2027-01-04",
+    "slot": "morning",
+    "time_est": "7:30 AM ET",
+    "utc_hour": 12,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1799065800,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "The Gravity Check",
+    "image_path": "content_assets/b2_082_0104_morning.jpg",
+    "caption": "How does a 75-pound dog weigh 300 pounds the exact second you try to move them off your spot on the bed? 🤔😂\n\n#germanshepherdmom #gsdworld #funnydogvideos #germanshepherd #gsd",
+    "pexels": {
+      "kind": "photo",
+      "id": 35743453,
+      "photographer": "Moonther Aga"
+    }
+  },
+  {
+    "day": 75,
+    "date_str": "2027-01-04",
+    "slot": "reel1",
+    "time_est": "10:30 AM ET",
+    "utc_hour": 15,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1799076600,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: They Love Having A 'Job'",
+    "hook": "FACT: THEY LOVE HAVING A 'JOB'",
+    "payoff": "Carrying a toy, checking the yard, or holding a heel gives shepherds real satisfaction.",
+    "source": {
+      "kind": "photo",
+      "id": 19024429,
+      "photographer": "Vasily Kleymenov"
+    },
+    "duration": 12,
+    "caption": "Working minds need purpose. 💼\n\nWhat's your dog's daily job?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdnation #gsd #gsdlife #germanshepherdfunny #gsdhumor"
+  },
+  {
+    "day": 75,
+    "date_str": "2027-01-04",
+    "slot": "afternoon",
+    "time_est": "1:00 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1799085600,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "Always Watching The Door",
+    "image_path": "content_assets/b2_083_0104_afternoon.jpg",
+    "caption": "Even when they're half asleep, one ear stays tuned to the front door—just to keep you safe. 🛡️🤍\n\n#foreverinmyheart #gsdtribute #souldog #germanshepherd #gsd",
+    "pexels": {
+      "kind": "photo",
+      "id": 9580296,
+      "photographer": "Manuella Schorchit"
+    }
+  },
+  {
+    "day": 75,
+    "date_str": "2027-01-04",
+    "slot": "reel2",
+    "time_est": "4:30 PM ET",
+    "utc_hour": 21,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1799098200,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "When You Pack A Suitcase",
+    "hook": "WHEN YOU PACK A SUITCASE",
+    "payoff": "Your shepherd sits directly inside it so you can't zip it.",
+    "source": {
+      "kind": "photo",
+      "id": 15520464,
+      "photographer": "Kate Ilchenko"
+    },
+    "duration": 12,
+    "caption": "Either he comes too, or nobody goes. 🧳🥹\n\nDoes yours know what suitcases mean?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#velcrodog #gsdcommunity #shepherdlife #dogmemes #germanshepherdoftheday"
+  },
+  {
+    "day": 75,
+    "date_str": "2027-01-04",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1799109000,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "Sunday Pack Story Time",
+    "image_path": "content_assets/b2_084_0104_evening.jpg",
+    "caption": "Sunday story time! 🐾 What's the funniest misunderstanding you've had with your German Shepherd lately?\n\n#velcrodog #gsdcommunity #shepherdlife #dogmemes #germanshepherdoftheday",
+    "pexels": {
+      "kind": "photo",
+      "id": 28774277,
+      "photographer": "Lauma Augstkalne"
+    }
+  },
+  {
+    "day": 75,
+    "date_str": "2027-01-04",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1799116200,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Let Them Sniff On Walks",
+    "hook": "TIP: LET THEM SNIFF ON WALKS",
+    "payoff": "Dedicate half your walk to brisk heeling and half to free sniffing—best of both worlds.",
+    "source": {
+      "kind": "photo",
+      "id": 16221145,
+      "photographer": "Alejandra Montenegro"
+    },
+    "duration": 12,
+    "caption": "Structured + sniffari = happy shepherd. 👃\n\nTry this balance tomorrow!\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog"
+  },
+  {
+    "day": 76,
+    "date_str": "2027-01-05",
+    "slot": "morning",
+    "time_est": "7:30 AM ET",
+    "utc_hour": 12,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1799152200,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "The Crunchy Carrot Fanatic",
+    "image_path": "content_assets/b2_085_0105_morning.jpg",
+    "caption": "Forget fancy biscuits—some shepherds act like a plain raw carrot is a Michelin-star steak. 🥕😂\n\nWhat's your shepherd's weirdest favorite veggie or fruit?\n\n#gsdworld #funnydogvideos #germanshepherd #gsd #gsdlife",
+    "pexels": {
+      "kind": "photo",
+      "id": 15267796,
+      "photographer": "RAFAEL  QUATY"
+    }
+  },
+  {
+    "day": 76,
+    "date_str": "2027-01-05",
+    "slot": "reel1",
+    "time_est": "10:30 AM ET",
+    "utc_hour": 15,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1799163000,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Record Progress Videos",
+    "hook": "TIP: RECORD PROGRESS VIDEOS",
+    "payoff": "Film a 10-second training clip today—you'll be amazed how far you come in 30 days.",
+    "source": {
+      "kind": "photo",
+      "id": 7348510,
+      "photographer": "RDNE Stock project"
+    },
+    "duration": 12,
+    "caption": "Celebrate small wins! 🎥\n\nWhat's your next milestone?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsd #gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove"
+  },
+  {
+    "day": 76,
+    "date_str": "2027-01-05",
+    "slot": "afternoon",
+    "time_est": "1:00 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1799172000,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "Walking Into The New Year",
+    "image_path": "content_assets/b2_086_0105_afternoon.jpg",
+    "caption": "Cold mornings feel warmer when you've got a German Shepherd trotting happily beside you. ❄️🖤\n\n#gsdtribute #souldog #germanshepherd #gsd #unconditionallove",
+    "pexels": {
+      "kind": "photo",
+      "id": 35389674,
+      "photographer": "Jordan Coleman"
+    }
+  },
+  {
+    "day": 76,
+    "date_str": "2027-01-05",
+    "slot": "reel2",
+    "time_est": "4:30 PM ET",
+    "utc_hour": 21,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1799184600,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: Hydration Helps Joint Health",
+    "hook": "FACT: HYDRATION HELPS JOINT HEALTH",
+    "payoff": "Keeping water accessible supports cartilage and recovery after active play.",
+    "source": {
+      "kind": "photo",
+      "id": 30826328,
+      "photographer": "Luan Albarracin"
+    },
+    "duration": 12,
+    "caption": "Healthy joints, happy walks. 🦴\n\nAny favorite joint tips?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog"
+  },
+  {
+    "day": 76,
+    "date_str": "2027-01-05",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1799195400,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "Share Your Puppy vs Grown Photo",
+    "image_path": "content_assets/b2_087_0105_evening.jpg",
+    "caption": "Throwback time! 📸 Tell us how big your shepherd was at 8 weeks vs now!\n\n#gsdcommunity #shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub",
+    "pexels": {
+      "kind": "photo",
+      "id": 27863676,
+      "photographer": "Mahmoud Yahyaoui"
+    }
+  },
+  {
+    "day": 76,
+    "date_str": "2027-01-05",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1799202600,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "The 'Didn'T Hear You' Look",
+    "hook": "THE 'DIDN'T HEAR YOU' LOOK",
+    "payoff": "Calling 'come inside' while he stares politely at a bird.",
+    "source": {
+      "kind": "photo",
+      "id": 10596307,
+      "photographer": "Alexey Demidov"
+    },
+    "duration": 12,
+    "caption": "Selective hearing at its finest. 🐦😂\n\nWhat distracts your shepherd most?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub #germanshepherdmom"
+  },
+  {
+    "day": 77,
+    "date_str": "2027-01-06",
+    "slot": "morning",
+    "time_est": "7:30 AM ET",
+    "utc_hour": 12,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1799238600,
+    "status": "ready",
+    "type": "image",
+    "content_type": "humor",
+    "title": "The 'I Heard That' Head Tilt",
+    "image_path": "content_assets/b2_088_0106_morning.jpg",
+    "caption": "You dropped a pen across the house. Cue the 45-degree head tilt of pure scientific investigation. 🤔🐾\n\nWhat's the silliest thing that triggers a head tilt?\n\n#funnydogvideos #germanshepherd #gsd #gsdlife #germanshepherdfunny",
+    "pexels": {
+      "kind": "photo",
+      "id": 27376004,
+      "photographer": "Doğan Alpaslan  Demir"
+    }
+  },
+  {
+    "day": 77,
+    "date_str": "2027-01-06",
+    "slot": "reel1",
+    "time_est": "10:30 AM ET",
+    "utc_hour": 15,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1799249400,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_fact",
+    "title": "Fact: Every Shepherd Has A Unique Voice",
+    "hook": "FACT: EVERY SHEPHERD HAS A UNIQUE VOICE",
+    "payoff": "From soft grumbles to dramatic yawns and alert barks—every dog has their own vocabulary.",
+    "source": {
+      "kind": "photo",
+      "id": 11584238,
+      "photographer": "Inge Van den Heuvel"
+    },
+    "duration": 12,
+    "caption": "Talkative breed! 🗣️\n\nWhat sound does yours make most?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog"
+  },
+  {
+    "day": 77,
+    "date_str": "2027-01-06",
+    "slot": "afternoon",
+    "time_est": "1:00 PM ET",
+    "utc_hour": 18,
+    "utc_minute": 0,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1799258400,
+    "status": "ready",
+    "type": "image",
+    "content_type": "loyalty/pride",
+    "title": "Pack For Life",
+    "image_path": "content_assets/b2_089_0106_afternoon.jpg",
+    "caption": "Once a German Shepherd chooses you as their person, you never walk through life alone again. 🖤🐾\n\n#souldog #germanshepherd #gsd #unconditionallove #rainbowbridge",
+    "pexels": {
+      "kind": "photo",
+      "id": 6234635,
+      "photographer": "Tima Miroshnichenko"
+    }
+  },
+  {
+    "day": 77,
+    "date_str": "2027-01-06",
+    "slot": "reel2",
+    "time_est": "4:30 PM ET",
+    "utc_hour": 21,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1799271000,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_tip",
+    "title": "Tip: Celebrate Every Good Choice",
+    "hook": "TIP: CELEBRATE EVERY GOOD CHOICE",
+    "payoff": "Catch your German Shepherd being good and praise them—positive connection builds unbreakable trust.",
+    "source": {
+      "kind": "photo",
+      "id": 10782391,
+      "photographer": "chickenbunny"
+    },
+    "duration": 12,
+    "caption": "Connection first, always. 🖤\n\nGive your shepherd a scratch from us!\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog #gsdcommunity"
+  },
+  {
+    "day": 77,
+    "date_str": "2027-01-06",
+    "slot": "evening",
+    "time_est": "7:30 PM ET",
+    "utc_hour": 0,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1799281800,
+    "status": "ready",
+    "type": "image",
+    "content_type": "community",
+    "title": "Pack Roll Call: January Edition",
+    "image_path": "content_assets/b2_090_0106_evening.jpg",
+    "caption": "January pack roll call! 🐾 Drop your shepherd's name, age, and favorite winter activity below!\n\n#shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub #germanshepherdmom",
+    "pexels": {
+      "kind": "photo",
+      "id": 13809231,
+      "photographer": "Juan Montes"
+    }
+  },
+  {
+    "day": 77,
+    "date_str": "2027-01-06",
+    "slot": "reel3",
+    "time_est": "9:30 PM ET",
+    "utc_hour": 2,
+    "utc_minute": 30,
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "timestamp_unix": 1799289000,
+    "status": "ready",
+    "type": "reel",
+    "content_type": "reel_humor",
+    "title": "New Year, Same Velcro Dog",
+    "hook": "NEW YEAR, SAME VELCRO DOG",
+    "payoff": "2026 or 2027—still following you into every single room.",
+    "source": {
+      "kind": "photo",
+      "id": 17537386,
+      "photographer": "Marian Havenga"
+    },
+    "duration": 12,
+    "caption": "Wouldn't trade it for anything. 🖤🐾\n\nTag your fellow shepherd lover!\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#dogmemes #germanshepherdoftheday #pointyearsclub #germanshepherdmom #gsdworld"
   }
 ]
