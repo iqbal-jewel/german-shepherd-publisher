@@ -8071,7 +8071,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796765400,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_tip",
     "title": "Tip: Use An Undercoat Rake Weekly",
@@ -8083,7 +8083,13 @@
       "photographer": "KATRIN  BOLOVTSOVA"
     },
     "duration": 12,
-    "caption": "Save your vacuum! 🧹\n\nWhich brush works best for you?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdclub #gsdnation #gsd #gsdlife #germanshepherdfunny"
+    "caption": "Save your vacuum! 🧹\n\nWhich brush works best for you?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdclub #gsdnation #gsd #gsdlife #germanshepherdfunny",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "3141611316191623",
+    "published_at_utc": "2026-12-08T21:32:28.113193+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18114182060205441"
   },
   {
     "day": 48,
