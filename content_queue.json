@@ -8009,7 +8009,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796743800,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_humor",
     "title": "Pov: You Opened A String Cheese",
@@ -8021,7 +8021,13 @@
       "photographer": "Alexander Mass"
     },
     "duration": 12,
-    "caption": "String cheese has a 5-mile acoustic radius. 🧀😂\n\nWhat snack summons your dog fastest?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub #germanshepherdmom"
+    "caption": "String cheese has a 5-mile acoustic radius. 🧀😂\n\nWhat snack summons your dog fastest?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub #germanshepherdmom",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "2069630887045437",
+    "published_at_utc": "2026-12-08T15:31:59.132559+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18041233325656306"
   },
   {
     "day": 48,
