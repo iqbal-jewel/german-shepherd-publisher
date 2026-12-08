@@ -7979,7 +7979,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796733000,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "humor",
     "title": "The Winter Coat Blowout",
@@ -7989,7 +7989,13 @@
       "kind": "photo",
       "id": 7223445,
       "photographer": "Annette Aigner"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122116577487530446",
+    "published_at_utc": "2026-12-08T12:31:00.795245+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18047054531833373"
   },
   {
     "day": 48,
