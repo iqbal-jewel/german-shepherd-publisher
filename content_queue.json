@@ -8227,7 +8227,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796839200,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "loyalty/pride",
     "title": "Eyes That Never Lie",
@@ -8237,7 +8237,13 @@
       "kind": "photo",
       "id": 10687303,
       "photographer": "Rohan Batra"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122116927611530446",
+    "published_at_utc": "2026-12-09T18:01:00.802788+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18156809242510209"
   },
   {
     "day": 49,
