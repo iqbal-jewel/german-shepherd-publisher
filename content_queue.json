@@ -8133,7 +8133,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796783400,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: Their Ears Rotate Independently",
@@ -8145,7 +8145,13 @@
       "photographer": "Ardit Mbrati"
     },
     "duration": 12,
-    "caption": "Built-in directional sonar. 📡\n\nEver watched their ears track a sound?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdnation #gsd #gsdlife #germanshepherdfunny #gsdhumor"
+    "caption": "Built-in directional sonar. 📡\n\nEver watched their ears track a sound?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdnation #gsd #gsdlife #germanshepherdfunny #gsdhumor",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1936088567798877",
+    "published_at_utc": "2026-12-09T02:31:52.644695+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18126075481940218"
   },
   {
     "day": 49,
