@@ -8257,7 +8257,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796851800,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: They Have Web-Like Feet",
@@ -8269,7 +8269,13 @@
       "photographer": "Julissa Pires"
     },
     "duration": 12,
-    "caption": "All-terrain athletes. 🐾\n\nDoes yours love swimming?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdnation #gsd #gsdlife #germanshepherdfunny #gsdhumor"
+    "caption": "All-terrain athletes. 🐾\n\nDoes yours love swimming?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdnation #gsd #gsdlife #germanshepherdfunny #gsdhumor",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1743018663883492",
+    "published_at_utc": "2026-12-09T21:31:42.835406+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17920582107471978"
   },
   {
     "day": 49,
