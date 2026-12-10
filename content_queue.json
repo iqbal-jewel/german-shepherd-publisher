@@ -8443,7 +8443,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796938200,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: Over 18 Muscles Move Their Ears",
@@ -8455,7 +8455,13 @@
       "photographer": "Marian Havenga"
     },
     "duration": 12,
-    "caption": "No wonder the head tilt is iconic. 👂\n\nWhat's your dog's cutest ear pose?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsd #gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove"
+    "caption": "No wonder the head tilt is iconic. 👂\n\nWhat's your dog's cutest ear pose?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsd #gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "2536818700129979",
+    "published_at_utc": "2026-12-10T21:32:18.488658+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18159341347554953"
   },
   {
     "day": 50,
