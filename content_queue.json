@@ -8381,7 +8381,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796916600,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_tip",
     "title": "Tip: Tire The Brain, Not Just The Legs",
@@ -8393,7 +8393,13 @@
       "photographer": "Inge Van den Heuvel"
     },
     "duration": 12,
-    "caption": "Work that shepherd brain! 🧠\n\nWhat's your favorite puzzle toy?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdnation #gsd #gsdlife #germanshepherdfunny #gsdhumor"
+    "caption": "Work that shepherd brain! 🧠\n\nWhat's your favorite puzzle toy?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdnation #gsd #gsdlife #germanshepherdfunny #gsdhumor",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1175756784826034",
+    "published_at_utc": "2026-12-10T15:34:00.687325+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18115078415189366"
   },
   {
     "day": 50,
