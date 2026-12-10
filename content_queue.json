@@ -8413,7 +8413,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796925600,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "loyalty/pride",
     "title": "Built For Loyalty",
@@ -8423,7 +8423,13 @@
       "kind": "photo",
       "id": 18248872,
       "photographer": "Marian Florinel Condruz"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122117150505530446",
+    "published_at_utc": "2026-12-10T18:00:37.748106+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17944377729400159"
   },
   {
     "day": 50,
