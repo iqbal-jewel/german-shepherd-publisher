@@ -8599,7 +8599,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797012000,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "loyalty/pride",
     "title": "Puppy Ears To Noble Guardian",
@@ -8609,7 +8609,13 @@
       "kind": "photo",
       "id": 10786371,
       "photographer": "Velroy Fernandes"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122117345019530446",
+    "published_at_utc": "2026-12-11T18:00:26.169025+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18156548800546975"
   },
   {
     "day": 51,
