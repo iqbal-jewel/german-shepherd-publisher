@@ -8629,7 +8629,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797024600,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_tip",
     "title": "Tip: Keep Training Sessions Under 10 Minutes",
@@ -8641,7 +8641,13 @@
       "photographer": "Julissa Pires"
     },
     "duration": 12,
-    "caption": "Leave them wanting more! ⏱️\n\nWhat are you training this week?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog"
+    "caption": "Leave them wanting more! ⏱️\n\nWhat are you training this week?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1666216068566274",
+    "published_at_utc": "2026-12-11T21:32:45.139087+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18142756003630467"
   },
   {
     "day": 51,
