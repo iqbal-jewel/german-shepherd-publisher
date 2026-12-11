@@ -8475,7 +8475,7 @@
       "instagram"
     ],
     "timestamp_unix": 1796949000,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "community",
     "title": "If Your Shepherd Had A Job Title",
@@ -8485,7 +8485,13 @@
       "kind": "photo",
       "id": 18216266,
       "photographer": "Piotr Wojnowski"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122117194413530446",
+    "published_at_utc": "2026-12-11T00:31:02.008589+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18127653394913684"
   },
   {
     "day": 50,
