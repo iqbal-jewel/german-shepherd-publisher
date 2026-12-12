@@ -8723,7 +8723,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797084000,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "humor",
     "title": "The Bed Hog Protocol",
@@ -8733,7 +8733,13 @@
       "kind": "photo",
       "id": 17800481,
       "photographer": "Elina Volkova"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122117626395530446",
+    "published_at_utc": "2026-12-12T14:00:49.968245+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18658134739002484"
   },
   {
     "day": 52,
