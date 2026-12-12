@@ -8691,7 +8691,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797042600,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: They Were The First Guide Dogs",
@@ -8703,7 +8703,13 @@
       "photographer": "Genadi Yakovlev"
     },
     "duration": 12,
-    "caption": "Intelligence meets heart. 🦮\n\nDid you know this history?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog #gsdcommunity"
+    "caption": "Intelligence meets heart. 🦮\n\nDid you know this history?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog #gsdcommunity",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1689524055885324",
+    "published_at_utc": "2026-12-12T02:32:00.294243+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17924500266496901"
   },
   {
     "day": 52,
