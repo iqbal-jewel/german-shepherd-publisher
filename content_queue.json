@@ -8753,7 +8753,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797093000,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_humor",
     "title": "Trying To Fold Laundry Alone",
@@ -8765,7 +8765,13 @@
       "photographer": "Yuliya Galagan"
     },
     "duration": 12,
-    "caption": "Laundry day is a team sport. 🧺😂\n\nDoes yours steal warm socks too?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdmom #gsdworld #funnydogvideos #germanshepherd #gsd"
+    "caption": "Laundry day is a team sport. 🧺😂\n\nDoes yours steal warm socks too?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdmom #gsdworld #funnydogvideos #germanshepherd #gsd",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1469928371400893",
+    "published_at_utc": "2026-12-12T16:32:28.157372+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18337025032263634"
   },
   {
     "day": 52,
