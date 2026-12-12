@@ -8815,7 +8815,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797112800,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: Sable Was The Original Coat",
@@ -8827,7 +8827,13 @@
       "photographer": "Tima Miroshnichenko"
     },
     "duration": 12,
-    "caption": "Every coat color is stunning. 🖤\n\nWhat color is your shepherd?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog #gsdcommunity"
+    "caption": "Every coat color is stunning. 🖤\n\nWhat color is your shepherd?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog #gsdcommunity",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1677332424410563",
+    "published_at_utc": "2026-12-12T22:01:50.941462+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18082322144725945"
   },
   {
     "day": 52,
