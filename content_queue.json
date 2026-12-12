@@ -8785,7 +8785,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797100200,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "loyalty/pride",
     "title": "The Dog Who Waits At The Door",
@@ -8795,7 +8795,13 @@
       "kind": "photo",
       "id": 34618467,
       "photographer": "Thái Trường Giang"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122117707107530446",
+    "published_at_utc": "2026-12-12T18:31:06.754627+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18136596361767398"
   },
   {
     "day": 52,
