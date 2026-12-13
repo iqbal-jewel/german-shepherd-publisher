@@ -8847,7 +8847,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797121800,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "community",
     "title": "Indoor Brain Games For Cold Days",
@@ -8857,7 +8857,13 @@
       "kind": "photo",
       "id": 35393530,
       "photographer": "Kaku Altynbekova"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122117767389530446",
+    "published_at_utc": "2026-12-13T00:30:26.723832+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18090235028693190"
   },
   {
     "day": 52,
