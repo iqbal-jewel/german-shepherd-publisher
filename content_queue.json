@@ -8939,7 +8939,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797179400,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_humor",
     "title": "When The Neighbor'S Leaf Blows By",
@@ -8951,7 +8951,13 @@
       "photographer": "Alexander Nadrilyanski"
     },
     "duration": 12,
-    "caption": "Neighborhood watch never takes a day off. 🍂🚨\n\nWhat's your dog's funniest false alarm?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdworld #funnydogvideos #germanshepherd #gsd #gsdlife"
+    "caption": "Neighborhood watch never takes a day off. 🍂🚨\n\nWhat's your dog's funniest false alarm?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdworld #funnydogvideos #germanshepherd #gsd #gsdlife",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "4318188325146087",
+    "published_at_utc": "2026-12-13T16:31:45.628791+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18193068856412134"
   },
   {
     "day": 53,
