@@ -8971,7 +8971,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797186600,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "loyalty/pride",
     "title": "Grey Muzzle, Golden Heart",
@@ -8981,7 +8981,13 @@
       "kind": "photo",
       "id": 12266589,
       "photographer": "Utopix Pictures Pictures"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122118000243530446",
+    "published_at_utc": "2026-12-13T18:31:08.293205+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18146928655677114"
   },
   {
     "day": 53,
