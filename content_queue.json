@@ -9001,7 +9001,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797199200,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: They Trot For Endurance",
@@ -9013,7 +9013,13 @@
       "photographer": "Alexey Demidov"
     },
     "duration": 12,
-    "caption": "Effortless athletic stride. 🏃\n\nHow far do you walk together?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdhumor #germanshepherdlove #velcrodog #gsdcommunity #shepherdlife"
+    "caption": "Effortless athletic stride. 🏃\n\nHow far do you walk together?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdhumor #germanshepherdlove #velcrodog #gsdcommunity #shepherdlife",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1161459573308130",
+    "published_at_utc": "2026-12-13T22:01:59.001158+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18098448368186213"
   },
   {
     "day": 53,
