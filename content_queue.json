@@ -9125,7 +9125,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797262200,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_tip",
     "title": "Tip: Reward Calmness Automatically",
@@ -9137,7 +9137,13 @@
       "photographer": "Jah Nomad"
     },
     "duration": 12,
-    "caption": "Capture calm behavior! ✨\n\nTry this tonight and watch the difference.\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdhumor #germanshepherdlove #velcrodog #gsdcommunity #shepherdlife"
+    "caption": "Capture calm behavior! ✨\n\nTry this tonight and watch the difference.\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdhumor #germanshepherdlove #velcrodog #gsdcommunity #shepherdlife",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1799531504437723",
+    "published_at_utc": "2026-12-14T15:32:49.256789+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18114303955908621"
   },
   {
     "day": 54,
