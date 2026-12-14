@@ -9063,7 +9063,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797215400,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_tip",
     "title": "Tip: Rotate Toys Every Few Days",
@@ -9075,7 +9075,13 @@
       "photographer": "Click to focus"
     },
     "duration": 12,
-    "caption": "Free new-toy excitement! 🧸\n\nHow many toys are out right now?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdlove #velcrodog #gsdcommunity #shepherdlife #dogmemes"
+    "caption": "Free new-toy excitement! 🧸\n\nHow many toys are out right now?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdlove #velcrodog #gsdcommunity #shepherdlife #dogmemes",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1483980367019590",
+    "published_at_utc": "2026-12-14T02:31:51.874885+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17981248103935923"
   },
   {
     "day": 54,
