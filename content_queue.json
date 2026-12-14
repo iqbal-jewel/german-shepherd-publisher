@@ -9187,7 +9187,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797283800,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: Their Nose Has 225 Million Receptors",
@@ -9199,7 +9199,13 @@
       "photographer": "Genadi Yakovlev"
     },
     "duration": 12,
-    "caption": "Superpower noses. 👃\n\nHave you tried scent games?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdlove #velcrodog #gsdcommunity #shepherdlife #dogmemes"
+    "caption": "Superpower noses. 👃\n\nHave you tried scent games?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdlove #velcrodog #gsdcommunity #shepherdlife #dogmemes",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "2059797435196993",
+    "published_at_utc": "2026-12-14T21:32:12.278687+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18055160006828623"
   },
   {
     "day": 54,
