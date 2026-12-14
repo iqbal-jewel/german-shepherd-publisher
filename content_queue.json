@@ -9095,7 +9095,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797251400,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "humor",
     "title": "Monday Alarm Clock: Wet Nose",
@@ -9105,7 +9105,13 @@
       "kind": "photo",
       "id": 18847896,
       "photographer": "Nikki L'Italien"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122118220305530446",
+    "published_at_utc": "2026-12-14T12:30:45.099009+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18004192617106862"
   },
   {
     "day": 54,
