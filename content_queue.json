@@ -9157,7 +9157,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797271200,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "loyalty/pride",
     "title": "The Steady Presence",
@@ -9167,7 +9167,13 @@
       "kind": "photo",
       "id": 4148977,
       "photographer": "Gustavo Fring"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122118348015530446",
+    "published_at_utc": "2026-12-14T18:01:10.982222+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18129318277692432"
   },
   {
     "day": 54,
