@@ -9311,7 +9311,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797348600,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: They Bond Deeply To One Family",
@@ -9323,7 +9323,13 @@
       "photographer": "Catherine  Sheila"
     },
     "duration": 12,
-    "caption": "Never a kennel dog—always family. 🏡\n\nWhere is yours right now?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdlove #velcrodog #gsdcommunity #shepherdlife #dogmemes"
+    "caption": "Never a kennel dog—always family. 🏡\n\nWhere is yours right now?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdlove #velcrodog #gsdcommunity #shepherdlife #dogmemes",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1895054871498091",
+    "published_at_utc": "2026-12-15T15:32:27.644350+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18145201510538294"
   },
   {
     "day": 55,
