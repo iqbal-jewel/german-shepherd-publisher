@@ -9281,7 +9281,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797337800,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "humor",
     "title": "Couch Rule: Negotiable",
@@ -9291,7 +9291,13 @@
       "kind": "photo",
       "id": 16337768,
       "photographer": "Irina Solianyk"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122118605781530446",
+    "published_at_utc": "2026-12-15T12:30:57.219720+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18094525004265127"
   },
   {
     "day": 55,
