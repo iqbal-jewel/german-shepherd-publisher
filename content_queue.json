@@ -9373,7 +9373,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797370200,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_humor",
     "title": "The Wet Dog Shake",
@@ -9385,7 +9385,13 @@
       "photographer": "Jozef Fehér"
     },
     "duration": 12,
-    "caption": "Timing is everything. 💦😂\n\nWho else gets soaked after every rainy walk?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsd #gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove"
+    "caption": "Timing is everything. 💦😂\n\nWho else gets soaked after every rainy walk?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsd #gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "2346316685948252",
+    "published_at_utc": "2026-12-15T21:31:34.864218+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18144945550711554"
   },
   {
     "day": 55,
