@@ -9529,7 +9529,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797444000,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "loyalty/pride",
     "title": "Born To Protect Their Pack",
@@ -9539,7 +9539,13 @@
       "kind": "photo",
       "id": 16494001,
       "photographer": "Saleh  Bakhshiyev"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122119036095530446",
+    "published_at_utc": "2026-12-16T18:00:39.407831+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17972004441232518"
   },
   {
     "day": 56,
