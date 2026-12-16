@@ -9497,7 +9497,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797435000,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: Puppy Teeth Are Needle-Sharp",
@@ -9510,11 +9510,12 @@
     },
     "duration": 12,
     "caption": "Landshark era explained! 🦈\n\nHow did you survive teething?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#velcrodog #gsdcommunity #shepherdlife #dogmemes #germanshepherdoftheday",
-    "attempts": 2,
+    "attempts": 3,
     "facebook_published": true,
     "fb_live_id": "2199923247564217",
-    "published_at_utc": "2026-12-16T15:32:24.729929+00:00",
-    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "published_at_utc": "2026-12-16T16:06:06.475432+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17999911809025596"
   },
   {
     "day": 56,
