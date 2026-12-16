@@ -9467,7 +9467,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797424200,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "humor",
     "title": "The Car Ride Co-Pilot",
@@ -9477,7 +9477,13 @@
       "kind": "photo",
       "id": 35259929,
       "photographer": "Joost van Os"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122118968673530446",
+    "published_at_utc": "2026-12-16T12:30:54.029271+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18124542752084151"
   },
   {
     "day": 56,
