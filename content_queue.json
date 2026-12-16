@@ -9405,7 +9405,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797381000,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "community",
     "title": "Rate Your Shepherd's Ears",
@@ -9415,7 +9415,13 @@
       "kind": "photo",
       "id": 8639600,
       "photographer": "Kate Eliot"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122118810201530446",
+    "published_at_utc": "2026-12-16T00:31:13.482875+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18093727502289008"
   },
   {
     "day": 55,
