@@ -9559,7 +9559,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797456600,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_humor",
     "title": "Playing Dead To Test Your Dog",
@@ -9572,11 +9572,12 @@
     },
     "duration": 12,
     "caption": "Priorities are crystal clear. 🎾😂\n\nWhat would yours do?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog",
-    "attempts": 1,
+    "attempts": 2,
     "facebook_published": true,
     "fb_live_id": "1178271137974798",
-    "published_at_utc": "2026-12-16T21:31:43.964200+00:00",
-    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "published_at_utc": "2026-12-16T22:02:52.558142+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18174776029476826"
   },
   {
     "day": 56,
