@@ -9435,7 +9435,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797388200,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_tip",
     "title": "Tip: Use High-Value Treats In New Places",
@@ -9448,11 +9448,12 @@
     },
     "duration": 12,
     "caption": "Match the reward to the environment. 🧀\n\nWhat's your dog's #1 jackpot treat?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdcommunity #shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub",
-    "attempts": 7,
+    "attempts": 8,
     "facebook_published": true,
     "fb_live_id": "1196281522885614",
-    "published_at_utc": "2026-12-16T02:31:18.793752+00:00",
-    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "published_at_utc": "2026-12-16T03:15:01.750870+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18000971961115135"
   },
   {
     "day": 56,
