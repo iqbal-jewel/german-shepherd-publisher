@@ -9695,7 +9695,12 @@
       "photographer": "RDNE Stock project"
     },
     "duration": 12,
-    "caption": "Make 'drop it' a happy game. 🎾\n\nDoes yours trade cleanly?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdcommunity #shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub"
+    "caption": "Make 'drop it' a happy game. 🎾\n\nDoes yours trade cleanly?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdcommunity #shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "2379231969476650",
+    "published_at_utc": "2026-12-17T15:32:14.801640+00:00",
+    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
     "day": 57,
