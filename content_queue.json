@@ -9745,7 +9745,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797543000,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: They Watch Human Eye Gaze",
@@ -9758,11 +9758,12 @@
     },
     "duration": 12,
     "caption": "They're always studying you. 👀\n\nDoes yours read your mind?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub #germanshepherdmom",
-    "attempts": 1,
+    "attempts": 2,
     "facebook_published": true,
     "fb_live_id": "1161571170122678",
-    "published_at_utc": "2026-12-17T21:31:18.834015+00:00",
-    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "published_at_utc": "2026-12-17T22:03:05.025369+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18094573232268319"
   },
   {
     "day": 57,
