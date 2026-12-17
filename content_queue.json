@@ -9715,7 +9715,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797530400,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "loyalty/pride",
     "title": "Unconditional Devotion",
@@ -9725,7 +9725,13 @@
       "kind": "photo",
       "id": 6907083,
       "photographer": "Morten H. Hansen"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122119248057530446",
+    "published_at_utc": "2026-12-17T18:00:59.431823+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18430062532158434"
   },
   {
     "day": 57,
