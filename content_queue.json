@@ -9653,7 +9653,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797510600,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "humor",
     "title": "Wrapper Crinkle Detected",
@@ -9663,7 +9663,13 @@
       "kind": "photo",
       "id": 7268657,
       "photographer": "Thirdman"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122119196529530446",
+    "published_at_utc": "2026-12-17T12:30:37.440704+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18485087923136022"
   },
   {
     "day": 57,
