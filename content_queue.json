@@ -9621,7 +9621,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797474600,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_tip",
     "title": "Tip: Avoid Running Right After Meals",
@@ -9634,11 +9634,12 @@
     },
     "duration": 12,
     "caption": "Important bloat prevention habit. 🥣\n\nShare this reminder with a GSD owner!\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub #germanshepherdmom",
-    "attempts": 3,
+    "attempts": 4,
     "facebook_published": true,
     "fb_live_id": "2283461558882391",
-    "published_at_utc": "2026-12-17T02:31:04.715831+00:00",
-    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "published_at_utc": "2026-12-17T03:06:49.620509+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17959818477294694"
   },
   {
     "day": 57,
