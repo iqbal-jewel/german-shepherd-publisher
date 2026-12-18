@@ -9901,7 +9901,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797616800,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "loyalty/pride",
     "title": "Watching Over The Little Ones",
@@ -9911,7 +9911,13 @@
       "kind": "photo",
       "id": 4331567,
       "photographer": "Borta"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122119469379530446",
+    "published_at_utc": "2026-12-18T18:01:10.821154+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17951021232366754"
   },
   {
     "day": 58,
