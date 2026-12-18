@@ -9777,7 +9777,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797553800,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "community",
     "title": "Winter Hydration Reminder",
@@ -9787,7 +9787,13 @@
       "kind": "photo",
       "id": 15007013,
       "photographer": "Ric hard"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122119295505530446",
+    "published_at_utc": "2026-12-18T00:30:24.807099+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18123399122097269"
   },
   {
     "day": 57,
