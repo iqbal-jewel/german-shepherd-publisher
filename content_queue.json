@@ -9807,7 +9807,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797561000,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_humor",
     "title": "When You Move Two Inches",
@@ -9819,7 +9819,13 @@
       "photographer": "Inge Van den Heuvel"
     },
     "duration": 12,
-    "caption": "Zero chill, 100% readiness. 🐾😂\n\nDoes yours shadow your every move?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdhumor #germanshepherdlove #velcrodog #gsdcommunity #shepherdlife"
+    "caption": "Zero chill, 100% readiness. 🐾😂\n\nDoes yours shadow your every move?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdhumor #germanshepherdlove #velcrodog #gsdcommunity #shepherdlife",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "2358671328311693",
+    "published_at_utc": "2026-12-18T02:32:27.699797+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18151725847572509"
   },
   {
     "day": 58,
