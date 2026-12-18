@@ -9869,7 +9869,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797607800,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: Double Coats Regulate Heat Too",
@@ -9881,7 +9881,13 @@
       "photographer": "Daniel Bendig"
     },
     "duration": 12,
-    "caption": "Never shave a double coat! ❄️\n\nHow often do you brush?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub #germanshepherdmom"
+    "caption": "Never shave a double coat! ❄️\n\nHow often do you brush?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub #germanshepherdmom",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1474322659108821",
+    "published_at_utc": "2026-12-18T15:32:33.209155+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18136117657840638"
   },
   {
     "day": 58,
