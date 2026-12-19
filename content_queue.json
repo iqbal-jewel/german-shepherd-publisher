@@ -10117,7 +10117,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797717600,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_humor",
     "title": "Trying To Take A Serious Photo",
@@ -10129,7 +10129,13 @@
       "photographer": "Luis Quintero"
     },
     "duration": 12,
-    "caption": "Photogenic? Depends on the millisecond. 📸😂\n\nShow us your goofiest photo!\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdlove #velcrodog #gsdcommunity #shepherdlife #dogmemes"
+    "caption": "Photogenic? Depends on the millisecond. 📸😂\n\nShow us your goofiest photo!\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdlove #velcrodog #gsdcommunity #shepherdlife #dogmemes",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1807372603660217",
+    "published_at_utc": "2026-12-19T22:02:27.326007+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18110243270564010"
   },
   {
     "day": 59,
