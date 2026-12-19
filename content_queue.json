@@ -9963,7 +9963,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797640200,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "community",
     "title": "Friday Photo Dump",
@@ -9973,7 +9973,13 @@
       "kind": "photo",
       "id": 35566035,
       "photographer": "Oğuzhan Q"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122119516809530446",
+    "published_at_utc": "2026-12-19T00:30:34.890838+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17966156856080437"
   },
   {
     "day": 58,
