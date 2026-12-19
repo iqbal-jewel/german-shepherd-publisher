@@ -10087,7 +10087,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797705000,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "loyalty/pride",
     "title": "Working Spirit, Family Heart",
@@ -10097,7 +10097,13 @@
       "kind": "photo",
       "id": 20106766,
       "photographer": "Mario A"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122119670955530446",
+    "published_at_utc": "2026-12-19T18:30:27.707434+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18601478950069752"
   },
   {
     "day": 59,
