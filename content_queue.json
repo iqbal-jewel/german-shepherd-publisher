@@ -10303,7 +10303,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797804000,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: Play Bows Mean 'I'M Friendly'",
@@ -10315,7 +10315,13 @@
       "photographer": "Rajesh S  Balouria"
     },
     "duration": 12,
-    "caption": "Pure joy invitation. 🐶\n\nDoes yours do the big play bow?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#pointyearsclub #germanshepherdmom #gsdworld #funnydogvideos #workingdog"
+    "caption": "Pure joy invitation. 🐶\n\nDoes yours do the big play bow?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#pointyearsclub #germanshepherdmom #gsdworld #funnydogvideos #workingdog",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1508597591226825",
+    "published_at_utc": "2026-12-20T22:02:00.958466+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17964487788014717"
   },
   {
     "day": 60,
