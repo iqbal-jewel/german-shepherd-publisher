@@ -10191,7 +10191,12 @@
       "photographer": "FOX ^.ᆽ.^= ∫"
     },
     "duration": 12,
-    "caption": "Real-life heroes. 🛡️\n\nHave you seen K9 SAR demos?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#pointyearsclub #germanshepherdmom #gsdworld #funnydogvideos #workingdog"
+    "caption": "Real-life heroes. 🛡️\n\nHave you seen K9 SAR demos?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#pointyearsclub #germanshepherdmom #gsdworld #funnydogvideos #workingdog",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1131298503229527",
+    "published_at_utc": "2026-12-20T02:31:37.161898+00:00",
+    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
     "day": 60,
