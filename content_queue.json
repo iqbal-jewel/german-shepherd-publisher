@@ -10211,7 +10211,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797775200,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "humor",
     "title": "The Side-Eye Of Judgment",
@@ -10221,7 +10221,13 @@
       "kind": "photo",
       "id": 1111530,
       "photographer": "lil artsy"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122119809693530446",
+    "published_at_utc": "2026-12-20T14:01:07.677723+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18363062881173297"
   },
   {
     "day": 60,
