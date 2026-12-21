@@ -10335,7 +10335,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797813000,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "community",
     "title": "Winter Coat Grooming Tip",
@@ -10345,7 +10345,13 @@
       "kind": "photo",
       "id": 31413796,
       "photographer": "Dominik Gryzbon"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122119882611530446",
+    "published_at_utc": "2026-12-21T00:30:20.377634+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17971352211252122"
   },
   {
     "day": 60,
