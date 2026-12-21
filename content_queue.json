@@ -10489,7 +10489,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797888600,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_humor",
     "title": "The Dramatic Flop",
@@ -10502,11 +10502,12 @@
     },
     "duration": 12,
     "caption": "Passive resistance masterclass. 🌳😂\n\nEver had to carry yours inside?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdcommunity #shepherdlife #dogmemes #germanshepherdoftheday #pointyearsclub",
-    "attempts": 1,
+    "attempts": 2,
     "facebook_published": true,
     "fb_live_id": "2111733219506759",
-    "published_at_utc": "2026-12-21T21:31:45.786334+00:00",
-    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "published_at_utc": "2026-12-21T22:03:38.970636+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17919796515663552"
   },
   {
     "day": 61,
