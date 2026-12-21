@@ -10427,7 +10427,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797867000,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: Long Coats Are A Recessive Gene",
@@ -10440,11 +10440,12 @@
     },
     "duration": 12,
     "caption": "Extra fluff, extra love. ✨\n\nShort coat or long coat team?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#pointyearsclub #germanshepherdmom #gsdworld #funnydogvideos #workingdog",
-    "attempts": 6,
+    "attempts": 7,
     "facebook_published": true,
     "fb_live_id": "2007599293951986",
-    "published_at_utc": "2026-12-21T15:31:29.547960+00:00",
-    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "published_at_utc": "2026-12-21T16:12:56.823766+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18124896599065533"
   },
   {
     "day": 61,
