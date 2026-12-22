@@ -10645,7 +10645,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797962400,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "loyalty/pride",
     "title": "The Greatest Gift On Four Paws",
@@ -10655,7 +10655,13 @@
       "kind": "photo",
       "id": 7268587,
       "photographer": "Thirdman"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122120196999530446",
+    "published_at_utc": "2026-12-22T18:00:24.423671+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18661911793048862"
   },
   {
     "day": 62,
