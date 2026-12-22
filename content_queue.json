@@ -10583,7 +10583,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797942600,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "humor",
     "title": "The Wrapping Paper Supervisor",
@@ -10593,7 +10593,13 @@
       "kind": "photo",
       "id": 16337794,
       "photographer": "Irina Solianyk"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122120145195530446",
+    "published_at_utc": "2026-12-22T12:30:53.370866+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18008645085034981"
   },
   {
     "day": 62,
