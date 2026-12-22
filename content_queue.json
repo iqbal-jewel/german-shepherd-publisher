@@ -10613,7 +10613,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797953400,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_tip",
     "title": "Tip: Socialize With Neutral Observation",
@@ -10625,7 +10625,13 @@
       "photographer": "Paul Groom Photography Bristol"
     },
     "duration": 12,
-    "caption": "Neutrality is true confidence. 🪑\n\nWhat's your favorite people-watching spot?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdmom #gsdworld #funnydogvideos #workingdog #gsdheritage"
+    "caption": "Neutrality is true confidence. 🪑\n\nWhat's your favorite people-watching spot?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdmom #gsdworld #funnydogvideos #workingdog #gsdheritage",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1262645363092613",
+    "published_at_utc": "2026-12-22T15:32:03.511673+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17963261238327075"
   },
   {
     "day": 62,
