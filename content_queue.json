@@ -10707,7 +10707,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797985800,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "community",
     "title": "Pick One For Your Shepherd",
@@ -10717,7 +10717,13 @@
       "kind": "photo",
       "id": 36607065,
       "photographer": "Mike Art 🎥 Visual Creator | Photography and Video 📸"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122120240529530446",
+    "published_at_utc": "2026-12-23T00:30:52.719896+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18118816040181446"
   },
   {
     "day": 62,
