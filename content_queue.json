@@ -10811,7 +10811,12 @@
       "photographer": "Yan Krukau"
     },
     "duration": 12,
-    "caption": "Quick two-finger check! 📏\n\nWhen did you last check fit?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdworld #funnydogvideos #workingdog #gsdheritage #canislupus"
+    "caption": "Quick two-finger check! 📏\n\nWhen did you last check fit?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdworld #funnydogvideos #workingdog #gsdheritage #canislupus",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "2504657410338636",
+    "published_at_utc": "2026-12-23T15:31:44.874132+00:00",
+    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
     "day": 63,
