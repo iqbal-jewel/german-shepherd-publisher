@@ -10737,7 +10737,7 @@
       "instagram"
     ],
     "timestamp_unix": 1797993000,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_humor",
     "title": "Eating Anything Crunchy",
@@ -10750,11 +10750,12 @@
     },
     "duration": 12,
     "caption": "Crunchy tax is mandatory. 🥕🐾\n\nWhat's your dog's favorite crunch?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#dogmemes #germanshepherdoftheday #pointyearsclub #germanshepherdmom #gsdworld",
-    "attempts": 1,
+    "attempts": 2,
     "facebook_published": true,
     "fb_live_id": "2354129118771898",
-    "published_at_utc": "2026-12-23T02:31:13.413118+00:00",
-    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "published_at_utc": "2026-12-23T03:02:41.300901+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17961512115340545"
   },
   {
     "day": 63,
