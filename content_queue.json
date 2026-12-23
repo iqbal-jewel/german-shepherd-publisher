@@ -10769,7 +10769,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798029000,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "humor",
     "title": "Delivery Truck Season",
@@ -10779,7 +10779,13 @@
       "kind": "photo",
       "id": 34472545,
       "photographer": "Ty Nguyễn"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122120323701530446",
+    "published_at_utc": "2026-12-23T12:30:17.669712+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18166828279500649"
   },
   {
     "day": 63,
