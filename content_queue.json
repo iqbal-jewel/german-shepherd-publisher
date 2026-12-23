@@ -10799,7 +10799,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798039800,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_tip",
     "title": "Tip: Check Collar Fit On Growing Pups",
@@ -10812,11 +10812,12 @@
     },
     "duration": 12,
     "caption": "Quick two-finger check! 📏\n\nWhen did you last check fit?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdworld #funnydogvideos #workingdog #gsdheritage #canislupus",
-    "attempts": 2,
+    "attempts": 3,
     "facebook_published": true,
     "fb_live_id": "2504657410338636",
-    "published_at_utc": "2026-12-23T15:31:44.874132+00:00",
-    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "published_at_utc": "2026-12-23T16:04:47.337591+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18117751745173138"
   },
   {
     "day": 63,
