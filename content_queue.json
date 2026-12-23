@@ -10749,7 +10749,12 @@
       "photographer": "Lauma Augstkalne"
     },
     "duration": 12,
-    "caption": "Crunchy tax is mandatory. 🥕🐾\n\nWhat's your dog's favorite crunch?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#dogmemes #germanshepherdoftheday #pointyearsclub #germanshepherdmom #gsdworld"
+    "caption": "Crunchy tax is mandatory. 🥕🐾\n\nWhat's your dog's favorite crunch?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#dogmemes #germanshepherdoftheday #pointyearsclub #germanshepherdmom #gsdworld",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "2354129118771898",
+    "published_at_utc": "2026-12-23T02:31:13.413118+00:00",
+    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
     "day": 63,
