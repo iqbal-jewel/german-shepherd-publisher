@@ -10984,7 +10984,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798126200,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_tip",
     "title": "Tip: Build A Calm Doorway Routine",
@@ -10996,7 +10996,13 @@
       "photographer": "Anastasiya Badun"
     },
     "duration": 12,
-    "caption": "Set the tone before stepping out. 🚪\n\nDoes yours wait at the door?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#funnydogvideos #workingdog #gsdheritage #canislupus #shepherdpower"
+    "caption": "Set the tone before stepping out. 🚪\n\nDoes yours wait at the door?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#funnydogvideos #workingdog #gsdheritage #canislupus #shepherdpower",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1153305270915520",
+    "published_at_utc": "2026-12-24T15:32:48.163246+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17961050307329469"
   },
   {
     "day": 64,
