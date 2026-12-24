@@ -10922,7 +10922,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798079400,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_humor",
     "title": "When You Come Home After 5 Minutes",
@@ -10935,11 +10935,12 @@
     },
     "duration": 12,
     "caption": "Best welcome home committee on the planet. ❤️🐾\n\nDoes yours bring a shoe or toy to greet you?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdoftheday #pointyearsclub #germanshepherdmom #gsdworld #funnydogvideos",
-    "attempts": 1,
+    "attempts": 2,
     "facebook_published": true,
     "fb_live_id": "1541350481388125",
-    "published_at_utc": "2026-12-24T02:31:14.942910+00:00",
-    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "published_at_utc": "2026-12-24T03:02:57.520155+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18007985267808394"
   },
   {
     "day": 64,
