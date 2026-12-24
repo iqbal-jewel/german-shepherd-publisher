@@ -10892,7 +10892,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798072200,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "community",
     "title": "Traveling With Your GSD?",
@@ -10902,7 +10902,13 @@
       "kind": "photo",
       "id": 33430641,
       "photographer": "Ty Nguyễn"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122120428671530446",
+    "published_at_utc": "2026-12-24T00:57:07.600764+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18121369346043005"
   },
   {
     "day": 63,
