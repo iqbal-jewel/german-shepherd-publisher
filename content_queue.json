@@ -11016,7 +11016,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798135200,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "loyalty/pride",
     "title": "Christmas Eve By The Fire",
@@ -11026,7 +11026,13 @@
       "kind": "photo",
       "id": 6606825,
       "photographer": "KATRIN  BOLOVTSOVA"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122120551863530446",
+    "published_at_utc": "2026-12-24T18:00:22.444807+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17944962600403691"
   },
   {
     "day": 64,
