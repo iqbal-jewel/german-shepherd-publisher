@@ -11170,7 +11170,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798212600,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: White Shepherds Are A Real Line",
@@ -11183,11 +11183,12 @@
     },
     "duration": 12,
     "caption": "Snow-white beauties. 🤍\n\nEver seen a white shepherd in person?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#workingdog #gsdheritage #canislupus #shepherdpower #germanshepherd",
-    "attempts": 4,
+    "attempts": 5,
     "facebook_published": true,
     "fb_live_id": "1476869037993279",
-    "published_at_utc": "2026-12-25T15:31:18.080321+00:00",
-    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "published_at_utc": "2026-12-25T16:08:34.764639+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18365829463220713"
   },
   {
     "day": 65,
