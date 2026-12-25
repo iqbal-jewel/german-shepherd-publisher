@@ -11232,7 +11232,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798234200,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_tip",
     "title": "Tip: Keep Holiday Trash Secure",
@@ -11244,7 +11244,13 @@
       "photographer": "Cre8ive Engine"
     },
     "duration": 12,
-    "caption": "Prevention beats an emergency vet visit. 🗑️\n\nStay safe this season!\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdheritage #canislupus #shepherdpower #germanshepherd #gsdguarddog"
+    "caption": "Prevention beats an emergency vet visit. 🗑️\n\nStay safe this season!\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdheritage #canislupus #shepherdpower #germanshepherd #gsdguarddog",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1210005998387368",
+    "published_at_utc": "2026-12-25T21:31:36.070987+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17987765376139119"
   },
   {
     "day": 65,
