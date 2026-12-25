@@ -11182,7 +11182,12 @@
       "photographer": "Anirudha Rasane"
     },
     "duration": 12,
-    "caption": "Snow-white beauties. 🤍\n\nEver seen a white shepherd in person?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#workingdog #gsdheritage #canislupus #shepherdpower #germanshepherd"
+    "caption": "Snow-white beauties. 🤍\n\nEver seen a white shepherd in person?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#workingdog #gsdheritage #canislupus #shepherdpower #germanshepherd",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1476869037993279",
+    "published_at_utc": "2026-12-25T15:31:18.080321+00:00",
+    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
     "day": 65,
