@@ -11078,7 +11078,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798158600,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "community",
     "title": "Night Before Christmas Pack Check",
@@ -11088,7 +11088,13 @@
       "kind": "photo",
       "id": 7348604,
       "photographer": "RDNE Stock project"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122120591343530446",
+    "published_at_utc": "2026-12-25T00:30:33.052665+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17998310238073662"
   },
   {
     "day": 64,
