@@ -11108,7 +11108,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798165800,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: They Communicate With Tail Angle",
@@ -11121,11 +11121,12 @@
     },
     "duration": 12,
     "caption": "Learn their tail language. 🐕\n\nWhat's your dog's happy wag?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdheritage #canislupus #shepherdpower #germanshepherd #gsdguarddog",
-    "attempts": 1,
+    "attempts": 2,
     "facebook_published": true,
     "fb_live_id": "1182193664508334",
-    "published_at_utc": "2026-12-25T02:31:45.195206+00:00",
-    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "published_at_utc": "2026-12-25T03:03:43.423205+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17951218326369725"
   },
   {
     "day": 65,
