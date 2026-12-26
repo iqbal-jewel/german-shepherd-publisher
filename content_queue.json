@@ -11264,7 +11264,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798245000,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "community",
     "title": "Show Us Their Christmas Gift",
@@ -11274,7 +11274,13 @@
       "kind": "photo",
       "id": 36758422,
       "photographer": "Jairo Chaves"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122120773035530446",
+    "published_at_utc": "2026-12-26T00:30:56.370527+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17907795468377173"
   },
   {
     "day": 65,
