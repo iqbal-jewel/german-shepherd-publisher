@@ -11326,7 +11326,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798293600,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "humor",
     "title": "Post-Holiday Nap Champion",
@@ -11336,7 +11336,13 @@
       "kind": "photo",
       "id": 14787485,
       "photographer": "Mohan Nannapaneni"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122120865285530446",
+    "published_at_utc": "2026-12-26T14:00:36.412312+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18348220591262018"
   },
   {
     "day": 66,
