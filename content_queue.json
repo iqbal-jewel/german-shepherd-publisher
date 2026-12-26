@@ -11356,7 +11356,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798302600,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_tip",
     "title": "Tip: Practice Handling Paws & Ears Early",
@@ -11369,11 +11369,12 @@
     },
     "duration": 12,
     "caption": "Make handling fun! 🩺\n\nHow is yours at the vet?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdheritage #canislupus #shepherdpower #germanshepherd #gsdguarddog",
-    "attempts": 1,
+    "attempts": 2,
     "facebook_published": true,
     "fb_live_id": "1668452860854989",
-    "published_at_utc": "2026-12-26T16:31:38.163000+00:00",
-    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "published_at_utc": "2026-12-26T17:03:21.542342+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18101714180134487"
   },
   {
     "day": 66,
