@@ -11294,7 +11294,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798252200,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_humor",
     "title": "Giving A New Toy",
@@ -11306,7 +11306,13 @@
       "photographer": "Vladimir Srajber"
     },
     "duration": 12,
-    "caption": "A new household record. 🧸😂\n\nHow long do plush toys last at your house?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdmom #gsdworld #funnydogvideos #germanshepherd #gsd"
+    "caption": "A new household record. 🧸😂\n\nHow long do plush toys last at your house?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherdmom #gsdworld #funnydogvideos #germanshepherd #gsd",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "2423760818392611",
+    "published_at_utc": "2026-12-26T02:31:40.920013+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18131700115921062"
   },
   {
     "day": 66,
