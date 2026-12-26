@@ -11388,7 +11388,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798309800,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "loyalty/pride",
     "title": "Forever Grateful For This Breed",
@@ -11398,7 +11398,13 @@
       "kind": "photo",
       "id": 36214885,
       "photographer": "Daniel Coker"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122120904009530446",
+    "published_at_utc": "2026-12-26T18:30:41.684553+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17945145351404314"
   },
   {
     "day": 66,
