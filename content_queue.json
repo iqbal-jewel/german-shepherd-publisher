@@ -11512,7 +11512,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798380000,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "humor",
     "title": "The Box Inspector",
@@ -11522,7 +11522,13 @@
       "kind": "photo",
       "id": 13081401,
       "photographer": "Amar  Preciado"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122121036393530446",
+    "published_at_utc": "2026-12-27T14:01:16.432024+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18136789516828598"
   },
   {
     "day": 67,
