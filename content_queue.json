@@ -11542,7 +11542,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798389000,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_tip",
     "title": "Tip: Warm Up Senior Dogs Slowly",
@@ -11554,7 +11554,13 @@
       "photographer": "molochkomolochko"
     },
     "duration": 12,
-    "caption": "Take care of those frosted muzzles! 🤍\n\nHow's your senior handling the cold?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#canislupus #shepherdpower #germanshepherd #gsdguarddog #gsdtraining"
+    "caption": "Take care of those frosted muzzles! 🤍\n\nHow's your senior handling the cold?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#canislupus #shepherdpower #germanshepherd #gsdguarddog #gsdtraining",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1900266741317306",
+    "published_at_utc": "2026-12-27T16:31:55.763016+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17985077918915300"
   },
   {
     "day": 67,
