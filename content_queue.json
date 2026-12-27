@@ -11450,7 +11450,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798331400,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "community",
     "title": "What Was Their Favorite Gift?",
@@ -11460,7 +11460,13 @@
       "kind": "photo",
       "id": 7268588,
       "photographer": "Thirdman"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122120940105530446",
+    "published_at_utc": "2026-12-27T00:30:44.057229+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18185419798450840"
   },
   {
     "day": 66,
