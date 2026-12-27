@@ -11480,7 +11480,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798338600,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_humor",
     "title": "When You Touch Your Car Keys",
@@ -11492,7 +11492,13 @@
       "photographer": "Aliaksei Semirski"
     },
     "duration": 12,
-    "caption": "Car ride radar is unmatched. 🚗🐾\n\nWho else has a ride-or-die co-pilot?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdworld #funnydogvideos #germanshepherd #gsd #gsdlife"
+    "caption": "Car ride radar is unmatched. 🚗🐾\n\nWho else has a ride-or-die co-pilot?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdworld #funnydogvideos #germanshepherd #gsd #gsdlife",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1740218560958760",
+    "published_at_utc": "2026-12-27T02:32:19.801020+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18188605381434160"
   },
   {
     "day": 67,
