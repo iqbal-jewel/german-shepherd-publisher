@@ -11574,7 +11574,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798396200,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "loyalty/pride",
     "title": "Always On The Same Team",
@@ -11584,7 +11584,12 @@
       "kind": "photo",
       "id": 18487426,
       "photographer": "Marian Havenga"
-    }
+    },
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122121077769530446",
+    "instagram_published": true,
+    "ig_live_id": "18140153404890726",
+    "published_at_utc": "2026-12-27T22:09:02.945567+00:00"
   },
   {
     "day": 67,
@@ -11598,7 +11603,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798408800,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_humor",
     "title": "The Sideways Crab Run",
@@ -11610,7 +11615,12 @@
       "photographer": "Julissa Pires"
     },
     "duration": 12,
-    "caption": "Pure joy in motion. 🦀😂\n\nDoes yours do the sideways hop?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdworld #funnydogvideos #germanshepherd #gsd #gsdlife"
+    "caption": "Pure joy in motion. 🦀😂\n\nDoes yours do the sideways hop?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdworld #funnydogvideos #germanshepherd #gsd #gsdlife",
+    "facebook_published": true,
+    "fb_live_id": "2273955823552766",
+    "instagram_published": true,
+    "ig_live_id": "18131206309917212",
+    "published_at_utc": "2026-12-27T22:09:02.970767+00:00"
   },
   {
     "day": 67,
