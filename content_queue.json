@@ -11788,7 +11788,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798493400,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: Coat Colors Shift As Puppies Grow",
@@ -11801,11 +11801,12 @@
     },
     "duration": 12,
     "caption": "Puppy glow-ups are wild! 📸\n\nDid your dog's coat change?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherd #gsdguarddog #gsdtraining #schutzhund #k9unit",
-    "attempts": 2,
+    "attempts": 3,
     "facebook_published": true,
     "fb_live_id": "3609520095873939",
-    "published_at_utc": "2026-12-28T21:31:35.132865+00:00",
-    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "published_at_utc": "2026-12-28T22:05:18.993377+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18126719483052449"
   },
   {
     "day": 68,
