@@ -11664,7 +11664,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798425000,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: They Dream In Rem Sleep",
@@ -11677,11 +11677,12 @@
     },
     "duration": 12,
     "caption": "Sweet shepherd dreams. 😴\n\nDoes yours bark in their sleep?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherd #gsdguarddog #gsdtraining #schutzhund #k9unit",
-    "attempts": 1,
+    "attempts": 2,
     "facebook_published": true,
     "fb_live_id": "1882072400090270",
-    "published_at_utc": "2026-12-28T02:31:23.972116+00:00",
-    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "published_at_utc": "2026-12-28T03:03:01.115824+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17920003245592336"
   },
   {
     "day": 68,
