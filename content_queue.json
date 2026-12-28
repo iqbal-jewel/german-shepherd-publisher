@@ -11758,7 +11758,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798480800,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "loyalty/pride",
     "title": "Loyalty That Never Ages",
@@ -11768,7 +11768,13 @@
       "kind": "photo",
       "id": 5954278,
       "photographer": "Brixiv"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122121247413530446",
+    "published_at_utc": "2026-12-28T18:00:20.032435+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18104915459397821"
   },
   {
     "day": 68,
