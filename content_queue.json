@@ -11726,7 +11726,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798471800,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_humor",
     "title": "Sharing The Couch With A Gsd",
@@ -11738,7 +11738,13 @@
       "photographer": "Green odette"
     },
     "duration": 12,
-    "caption": "Fair trade, apparently. 🛋️🐾\n\nWho rules your living room?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdworld #funnydogvideos #germanshepherd #gsd #gsdlife"
+    "caption": "Fair trade, apparently. 🛋️🐾\n\nWho rules your living room?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdworld #funnydogvideos #germanshepherd #gsd #gsdlife",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1830239491364029",
+    "published_at_utc": "2026-12-28T15:32:00.567596+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17918930763482063"
   },
   {
     "day": 68,
