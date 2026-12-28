@@ -11634,7 +11634,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798417800,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "community",
     "title": "Sunday Pack Check-In",
@@ -11644,7 +11644,13 @@
       "kind": "photo",
       "id": 18058223,
       "photographer": "Nano Erdozain"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122121117279530446",
+    "published_at_utc": "2026-12-28T00:30:24.317947+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18382309552244628"
   },
   {
     "day": 67,
