@@ -11696,7 +11696,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798461000,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "humor",
     "title": "The Zoomies Forecast",
@@ -11706,7 +11706,13 @@
       "kind": "photo",
       "id": 7119301,
       "photographer": "Srombi Christian"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122121195357530446",
+    "published_at_utc": "2026-12-28T12:30:52.488150+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18041193869912508"
   },
   {
     "day": 68,
