@@ -11882,7 +11882,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798547400,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "humor",
     "title": "The Doorway Blockade",
@@ -11892,7 +11892,13 @@
       "kind": "photo",
       "id": 6568482,
       "photographer": "cottonbro studio"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122121360009530446",
+    "published_at_utc": "2026-12-29T12:30:43.773533+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17877869691641877"
   },
   {
     "day": 69,
