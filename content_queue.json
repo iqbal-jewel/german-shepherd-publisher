@@ -11912,7 +11912,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798558200,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: They Excel At Agility & Herding",
@@ -11924,7 +11924,13 @@
       "photographer": "Stephen Llevares"
     },
     "duration": 12,
-    "caption": "Born athletes. 🏅\n\nWhat sport would yours rock?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherd #gsdguarddog #gsdtraining #schutzhund #k9unit"
+    "caption": "Born athletes. 🏅\n\nWhat sport would yours rock?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#germanshepherd #gsdguarddog #gsdtraining #schutzhund #k9unit",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "2951304191917354",
+    "published_at_utc": "2026-12-29T15:31:36.939347+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18120297959027389"
   },
   {
     "day": 69,
