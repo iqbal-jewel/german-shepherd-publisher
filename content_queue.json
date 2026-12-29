@@ -11944,7 +11944,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798567200,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "loyalty/pride",
     "title": "The Silent Conversation",
@@ -11954,7 +11954,13 @@
       "kind": "photo",
       "id": 7348528,
       "photographer": "RDNE Stock project"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122121406329530446",
+    "published_at_utc": "2026-12-29T18:00:57.876426+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18463866592193294"
   },
   {
     "day": 69,
