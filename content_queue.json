@@ -11820,7 +11820,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798504200,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "community",
     "title": "Top 3 Shepherd Memories Of 2026",
@@ -11830,7 +11830,13 @@
       "kind": "photo",
       "id": 32306169,
       "photographer": "Tomás Asurmendi"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122121281547530446",
+    "published_at_utc": "2026-12-29T00:30:40.890078+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18126167390078698"
   },
   {
     "day": 68,
