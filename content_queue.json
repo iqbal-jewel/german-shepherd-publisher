@@ -11974,7 +11974,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798579800,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_tip",
     "title": "Tip: Use One Clear Word Per Command",
@@ -11987,11 +11987,12 @@
     },
     "duration": 12,
     "caption": "Clear rules = confident dog. 🗣️\n\nDoes everyone use the same cues?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdguarddog #gsdtraining #schutzhund #k9unit #germanshepherdclub",
-    "attempts": 2,
+    "attempts": 3,
     "facebook_published": true,
     "fb_live_id": "1588244863139880",
-    "published_at_utc": "2026-12-29T21:31:11.272533+00:00",
-    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "published_at_utc": "2026-12-29T22:04:24.012924+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17975009832198701"
   },
   {
     "day": 69,
