@@ -11850,7 +11850,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798511400,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_tip",
     "title": "Tip: Always Carry Fresh Water On Drives",
@@ -11863,11 +11863,12 @@
     },
     "duration": 12,
     "caption": "Road-trip essential! 💧\n\nAlways pack water.\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdguarddog #gsdtraining #schutzhund #k9unit #germanshepherdclub",
-    "attempts": 5,
+    "attempts": 6,
     "facebook_published": true,
     "fb_live_id": "2664852547261288",
-    "published_at_utc": "2026-12-29T02:32:02.810102+00:00",
-    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "published_at_utc": "2026-12-29T03:11:06.996083+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17935177239431571"
   },
   {
     "day": 69,
