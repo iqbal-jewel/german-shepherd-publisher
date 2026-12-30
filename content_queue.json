@@ -12006,7 +12006,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798590600,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "community",
     "title": "Fireworks Prep Checklist",
@@ -12016,7 +12016,13 @@
       "kind": "photo",
       "id": 29822843,
       "photographer": "Impact Dog Crates"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122121443661530446",
+    "published_at_utc": "2026-12-30T00:31:07.874173+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17889286632526633"
   },
   {
     "day": 69,
