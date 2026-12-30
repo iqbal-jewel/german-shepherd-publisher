@@ -12068,7 +12068,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798633800,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "humor",
     "title": "The 'Did You Say Walk?' Stare",
@@ -12078,7 +12078,13 @@
       "kind": "photo",
       "id": 7348599,
       "photographer": "RDNE Stock project"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122121529479530446",
+    "published_at_utc": "2026-12-30T12:30:42.111010+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18354153181248606"
   },
   {
     "day": 70,
