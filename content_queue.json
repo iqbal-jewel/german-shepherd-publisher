@@ -12036,7 +12036,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798597800,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_humor",
     "title": "The Ice Cube Tax",
@@ -12049,11 +12049,12 @@
     },
     "duration": 12,
     "caption": "Cheapest dog treat in the world. 🧊😂\n\nDoes yours love 'water cookies'?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsd #gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove",
-    "attempts": 4,
+    "attempts": 5,
     "facebook_published": true,
     "fb_live_id": "1964444711594497",
-    "published_at_utc": "2026-12-30T02:31:02.130529+00:00",
-    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "published_at_utc": "2026-12-30T03:07:53.018643+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18135044449860465"
   },
   {
     "day": 70,
