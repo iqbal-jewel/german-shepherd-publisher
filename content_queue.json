@@ -12098,7 +12098,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798644600,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: Cold Air Boosts Scent Retention",
@@ -12110,7 +12110,13 @@
       "photographer": "Inge Van den Heuvel"
     },
     "duration": 12,
-    "caption": "Winter sniffari mode! ❄️\n\nNotice more sniffing in cold weather?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdguarddog #gsdtraining #schutzhund #k9unit #germanshepherdclub"
+    "caption": "Winter sniffari mode! ❄️\n\nNotice more sniffing in cold weather?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdguarddog #gsdtraining #schutzhund #k9unit #germanshepherdclub",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "2403418820484262",
+    "published_at_utc": "2026-12-30T15:32:19.368730+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18422730334092034"
   },
   {
     "day": 70,
