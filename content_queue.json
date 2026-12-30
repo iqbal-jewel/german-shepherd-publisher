@@ -12130,7 +12130,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798653600,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "loyalty/pride",
     "title": "Every Walk Is An Adventure",
@@ -12140,7 +12140,13 @@
       "kind": "photo",
       "id": 35103604,
       "photographer": "Cara Denison"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122121580695530446",
+    "published_at_utc": "2026-12-30T18:00:55.732101+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18112876109634708"
   },
   {
     "day": 70,
