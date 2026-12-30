@@ -12160,7 +12160,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798666200,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_tip",
     "title": "Tip: Make Recall The Best Part Of Their Day",
@@ -12172,7 +12172,13 @@
       "photographer": "Lazaro  Rodriguez Jr"
     },
     "duration": 12,
-    "caption": "Keep 'Come' joyful! 🏃\n\nReward every single recall!\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdtraining #schutzhund #k9unit #germanshepherdclub #gsdnation"
+    "caption": "Keep 'Come' joyful! 🏃\n\nReward every single recall!\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdtraining #schutzhund #k9unit #germanshepherdclub #gsdnation",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "2283230422603894",
+    "published_at_utc": "2026-12-30T21:32:50.062872+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17954644746365475"
   },
   {
     "day": 70,
