@@ -12284,7 +12284,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798731000,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: Senior Shepherds Stay Sharp",
@@ -12297,11 +12297,12 @@
     },
     "duration": 12,
     "caption": "Keep those senior brains busy. 🧠\n\nHow old is your oldest shepherd?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdtraining #schutzhund #k9unit #germanshepherdclub #gsdnation",
-    "attempts": 1,
+    "attempts": 2,
     "facebook_published": true,
     "fb_live_id": "30808076758793155",
-    "published_at_utc": "2026-12-31T15:31:18.483485+00:00",
-    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "published_at_utc": "2026-12-31T16:02:45.289083+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18133978558845458"
   },
   {
     "day": 71,
