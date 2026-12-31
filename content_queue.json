@@ -12254,7 +12254,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798720200,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "humor",
     "title": "New Year's Eve Bedtime: 9 PM",
@@ -12264,7 +12264,13 @@
       "kind": "photo",
       "id": 1996851,
       "photographer": "Rafael Barros"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122121698175530446",
+    "published_at_utc": "2026-12-31T12:30:44.166447+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18085291541397288"
   },
   {
     "day": 71,
