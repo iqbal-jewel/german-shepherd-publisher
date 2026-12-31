@@ -12316,7 +12316,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798740000,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "loyalty/pride",
     "title": "Into Another Year Together",
@@ -12326,7 +12326,13 @@
       "kind": "photo",
       "id": 26987153,
       "photographer": "Volker Kaes"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122121750837530446",
+    "published_at_utc": "2026-12-31T18:01:04.314928+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17938423629166574"
   },
   {
     "day": 71,
