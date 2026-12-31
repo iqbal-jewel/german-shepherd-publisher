@@ -12222,7 +12222,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798684200,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_humor",
     "title": "When A Stranger Pets Another Dog",
@@ -12235,11 +12235,12 @@
     },
     "duration": 12,
     "caption": "Loyalty is a two-way street. 👀🐾\n\nDoes yours get jealous?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog",
-    "attempts": 7,
+    "attempts": 8,
     "facebook_published": true,
     "fb_live_id": "1821994772432944",
-    "published_at_utc": "2026-12-31T02:45:31.216547+00:00",
-    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "published_at_utc": "2026-12-31T03:29:11.650709+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18199458748400121"
   },
   {
     "day": 71,
