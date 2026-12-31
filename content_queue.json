@@ -12346,7 +12346,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798752600,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_humor",
     "title": "Morning Stretch With A Groan",
@@ -12359,11 +12359,12 @@
     },
     "duration": 12,
     "caption": "Best sound of the morning. 🥱❤️\n\nDoes yours squeak when they stretch?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#gsdlife #germanshepherdfunny #gsdhumor #germanshepherdlove #velcrodog",
-    "attempts": 3,
+    "attempts": 4,
     "facebook_published": true,
     "fb_live_id": "4232760587021738",
-    "published_at_utc": "2026-12-31T21:31:25.797585+00:00",
-    "last_error": "instagram: upload HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "published_at_utc": "2026-12-31T22:06:55.859559+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18022161087002588"
   },
   {
     "day": 71,
