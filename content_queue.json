@@ -12440,7 +12440,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798806600,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "humor",
     "title": "2027 Resolution: More Treats",
@@ -12450,7 +12450,13 @@
       "kind": "photo",
       "id": 8520729,
       "photographer": "Ave Calvar Martinez"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122121874041530446",
+    "published_at_utc": "2027-01-01T12:31:14.038157+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18038947460882096"
   },
   {
     "day": 72,
