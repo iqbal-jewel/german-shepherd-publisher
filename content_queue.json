@@ -12408,7 +12408,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798770600,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_tip",
     "title": "Tip: Give Them A Quiet Den During Parties",
@@ -12420,7 +12420,13 @@
       "photographer": "Nothing Ahead"
     },
     "duration": 12,
-    "caption": "Even social dogs need a break. 🏡\n\nDoes yours love guests or prefer quiet?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#k9unit #germanshepherdclub #gsdnation #gsd #gsdlife"
+    "caption": "Even social dogs need a break. 🏡\n\nDoes yours love guests or prefer quiet?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#k9unit #germanshepherdclub #gsdnation #gsd #gsdlife",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "4230922303867057",
+    "published_at_utc": "2027-01-01T02:32:30.806864+00:00",
+    "instagram_published": true,
+    "ig_live_id": "17985787998132698"
   },
   {
     "day": 72,
