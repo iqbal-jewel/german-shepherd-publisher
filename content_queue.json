@@ -12378,7 +12378,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798763400,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "community",
     "title": "Safe & Calm New Year's Eve",
@@ -12388,7 +12388,13 @@
       "kind": "photo",
       "id": 39571624,
       "photographer": "Raktim"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122121794007530446",
+    "published_at_utc": "2027-01-01T00:31:15.377249+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18482437999189486"
   },
   {
     "day": 71,
