@@ -12532,7 +12532,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798839000,
-    "status": "ready",
+    "status": "published",
     "type": "reel",
     "content_type": "reel_fact",
     "title": "Fact: They Notice Emotional Tone",
@@ -12544,7 +12544,13 @@
       "photographer": "Nothing Ahead"
     },
     "duration": 12,
-    "caption": "Empathetic companions. ❤️\n\nDoes yours comfort you when you're down?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#k9unit #germanshepherdclub #gsdnation #gsd #gsdlife"
+    "caption": "Empathetic companions. ❤️\n\nDoes yours comfort you when you're down?\n\nFollow @germanshepherdco for daily German Shepherd content 🐾\n\n#k9unit #germanshepherdclub #gsdnation #gsd #gsdlife",
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "2203944120492090",
+    "published_at_utc": "2027-01-01T21:32:10.726660+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18184634332455525"
   },
   {
     "day": 72,
