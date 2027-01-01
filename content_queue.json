@@ -12502,7 +12502,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798826400,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "loyalty/pride",
     "title": "Happy New Year, Pack!",
@@ -12512,7 +12512,13 @@
       "kind": "photo",
       "id": 35333083,
       "photographer": "Ruben Boekeloo"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122121917739530446",
+    "published_at_utc": "2027-01-01T18:00:40.294702+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18504696355106043"
   },
   {
     "day": 72,
