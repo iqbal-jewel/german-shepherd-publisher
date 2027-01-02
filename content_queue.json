@@ -12626,7 +12626,7 @@
       "instagram"
     ],
     "timestamp_unix": 1798898400,
-    "status": "ready",
+    "status": "published",
     "type": "image",
     "content_type": "humor",
     "title": "The Backseat Supervisor",
@@ -12636,7 +12636,13 @@
       "kind": "photo",
       "id": 36620004,
       "photographer": "Wayne Bisset"
-    }
+    },
+    "attempts": 1,
+    "facebook_published": true,
+    "fb_live_id": "1393452917180828_122122052781530446",
+    "published_at_utc": "2027-01-02T14:01:06.438502+00:00",
+    "instagram_published": true,
+    "ig_live_id": "18163453948518353"
   },
   {
     "day": 73,
